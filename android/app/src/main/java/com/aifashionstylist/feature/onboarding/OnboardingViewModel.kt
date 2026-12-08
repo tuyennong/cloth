@@ -4,6 +4,7 @@ import android.net.Uri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aifashionstylist.core.di.AppContainer
+import com.aifashionstylist.core.network.ApiConfig
 import com.aifashionstylist.data.model.GuestCreateRequest
 import com.aifashionstylist.data.model.MeasurementsIn
 import com.aifashionstylist.data.model.MetaResponse
@@ -37,6 +38,11 @@ data class OnboardingState(
     val avatarUri: Uri? = null,
     val saving: Boolean = false,
     val error: String? = null,
+    val serverUrl: String = ApiConfig.baseUrl,
+    val serverDialogOpen: Boolean = false,
+    val serverChecking: Boolean = false,
+    val serverMessage: String? = null,
+    val serverMessageIsError: Boolean = false,
 ) {
     val totalSteps: Int get() = 5
     val canContinue: Boolean
@@ -54,15 +60,78 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
 
     init {
         viewModelScope.launch {
-            container.meta.meta().onSuccess { meta ->
-                _state.update {
-                    it.copy(
-                        meta = meta,
-                        styles = it.styles.ifEmpty { meta.styles.take(3).toSet() },
-                        favoriteColors = it.favoriteColors.ifEmpty { meta.colors.take(3).map { c -> c.name }.toSet() },
-                    )
-                }
+            val saved = container.sessionStore.loadBaseUrl()
+            _state.update { it.copy(serverUrl = saved ?: ApiConfig.baseUrl) }
+            refreshMeta()
+        }
+    }
+
+    private suspend fun refreshMeta() {
+        container.meta.meta().onSuccess { meta ->
+            _state.update {
+                it.copy(
+                    meta = meta,
+                    styles = it.styles.ifEmpty { meta.styles.take(3).toSet() },
+                    favoriteColors = it.favoriteColors.ifEmpty { meta.colors.take(3).map { c -> c.name }.toSet() },
+                )
             }
+        }
+    }
+
+    fun openServerDialog() = _state.update {
+        it.copy(
+            serverDialogOpen = true,
+            serverUrl = ApiConfig.baseUrl,
+            serverMessage = null,
+            serverMessageIsError = false,
+        )
+    }
+
+    fun closeServerDialog() = _state.update { it.copy(serverDialogOpen = false) }
+
+    fun setServerUrl(value: String) = _state.update { it.copy(serverUrl = value) }
+
+    fun testAndSaveServer() {
+        if (_state.value.serverChecking) return
+        val normalized = ApiConfig.normalize(_state.value.serverUrl)
+        if (normalized == null) {
+            _state.update {
+                it.copy(
+                    serverMessage = "Enter a full address such as http://192.168.1.20:8000/",
+                    serverMessageIsError = true,
+                )
+            }
+            return
+        }
+        val previous = ApiConfig.baseUrl
+        ApiConfig.update(normalized)
+        _state.update { it.copy(serverChecking = true, serverMessage = null, serverMessageIsError = false) }
+        viewModelScope.launch {
+            container.meta.meta()
+                .onSuccess { meta ->
+                    container.sessionStore.setBaseUrl(normalized)
+                    _state.update {
+                        it.copy(
+                            meta = meta,
+                            serverUrl = normalized,
+                            serverChecking = false,
+                            serverDialogOpen = false,
+                            serverMessage = null,
+                            serverMessageIsError = false,
+                            error = null,
+                        )
+                    }
+                }
+                .onFailure { failure ->
+                    ApiConfig.update(previous)
+                    _state.update {
+                        it.copy(
+                            serverChecking = false,
+                            serverMessage = failure.message ?: "Couldn't reach that server. Check the address and try again.",
+                            serverMessageIsError = true,
+                        )
+                    }
+                }
         }
     }
 

@@ -16,8 +16,26 @@ $env:JAVA_HOME="C:\Program Files\Java\jdk-18.0.1.1"   # or your JDK 17+ path
 The APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
 
 By default the app talks to `http://10.0.2.2:8000/`, which reaches the host
-machine from an Android emulator. For a physical device use your computer's LAN
-address:
+machine from an Android emulator. The onboarding screen also has a
+**Server** link where the address can be changed at runtime and tested, so the
+same APK works on an emulator, a USB device, or a phone on Wi-Fi.
+
+Common addresses:
+
+- Emulator: `http://10.0.2.2:8000/`
+- USB device with `adb reverse tcp:8000 tcp:8000`: `http://127.0.0.1:8000/`
+- Phone and PC on the same Wi-Fi: `http://<PC-LAN-IP>:8000/`
+
+For a USB device:
+
+```powershell
+adb reverse tcp:8000 tcp:8000
+```
+
+The backend must listen on `0.0.0.0` (the command below does), and the PC
+firewall must allow port 8000 for Wi-Fi access.
+
+To bake a default address into the APK instead:
 
 ```powershell
 .\gradlew.bat assembleDebug -PAPI_BASE_URL=http://192.168.1.20:8000/

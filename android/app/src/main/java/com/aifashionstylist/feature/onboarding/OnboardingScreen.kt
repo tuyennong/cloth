@@ -22,6 +22,8 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Slider
@@ -47,6 +49,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import coil.compose.AsyncImage
+import com.aifashionstylist.core.network.ApiConfig
 import com.aifashionstylist.core.ui.LocalAppContainer
 import com.aifashionstylist.core.ui.components.ChipFlow
 import com.aifashionstylist.core.ui.components.ColorDot
@@ -195,9 +198,104 @@ fun OnboardingFlow(onFinished: () -> Unit) {
                     modifier = Modifier.fillMaxWidth(),
                     textAlign = TextAlign.Center,
                 )
+                TextButton(
+                    onClick = viewModel::openServerDialog,
+                    enabled = !state.saving,
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Text(
+                        "⚙️ Server: ${ApiConfig.display()}",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
             }
         }
     }
+
+    if (state.serverDialogOpen) {
+        ServerDialog(
+            url = state.serverUrl,
+            checking = state.serverChecking,
+            message = state.serverMessage,
+            isError = state.serverMessageIsError,
+            onUrlChange = viewModel::setServerUrl,
+            onSave = viewModel::testAndSaveServer,
+            onDismiss = viewModel::closeServerDialog,
+        )
+    }
+}
+
+@Composable
+private fun ServerDialog(
+    url: String,
+    checking: Boolean,
+    message: String?,
+    isError: Boolean,
+    onUrlChange: (String) -> Unit,
+    onSave: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    AlertDialog(
+        onDismissRequest = { if (!checking) onDismiss() },
+        title = { Text("Stylist server", style = MaterialTheme.typography.titleLarge) },
+        text = {
+            Column {
+                Text(
+                    "Point the app at the computer running the backend.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(10.dp))
+                OutlinedTextField(
+                    value = url,
+                    onValueChange = onUrlChange,
+                    label = { Text("Server address") },
+                    placeholder = { Text("http://10.0.2.2:8000/") },
+                    singleLine = true,
+                    enabled = !checking,
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    "Emulator: http://10.0.2.2:8000/\n" +
+                        "USB device: http://127.0.0.1:8000/ (run adb reverse tcp:8000 tcp:8000)\n" +
+                        "Wi-Fi phone: http://<PC-LAN-IP>:8000/",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                if (message != null) {
+                    Spacer(Modifier.height(10.dp))
+                    InfoBanner(
+                        text = message,
+                        emoji = if (isError) "⚠️" else "✅",
+                        containerColor = if (isError) {
+                            MaterialTheme.colorScheme.errorContainer
+                        } else {
+                            MaterialTheme.colorScheme.secondaryContainer
+                        },
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onSave, enabled = !checking) {
+                if (checking) {
+                    CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp)
+                    Spacer(Modifier.width(8.dp))
+                    Text("Testing…")
+                } else {
+                    Text("Save & test")
+                }
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss, enabled = !checking) { Text("Cancel") }
+        },
+        shape = MaterialTheme.shapes.large,
+        containerColor = MaterialTheme.colorScheme.surface,
+    )
 }
 
 @Composable

@@ -34,7 +34,7 @@ class ApiExecutor {
         Result.failure(
             ApiException(
                 code = "NETWORK_ERROR",
-                message = "I can't reach the stylist right now. Check that the backend is running and try again.",
+                message = "I can't reach the stylist at ${ApiConfig.display()}. Check that the backend is running, then try again — or change the server address below.",
             )
         )
     } catch (error: ApiException) {

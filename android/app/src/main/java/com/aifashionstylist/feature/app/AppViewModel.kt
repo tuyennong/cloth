@@ -28,6 +28,7 @@ class AppViewModel(private val container: AppContainer) : ViewModel() {
     fun restore() {
         viewModelScope.launch {
             _state.value = SessionState.Loading
+            container.sessionStore.loadBaseUrl()
             val token = container.sessionStore.loadToken()
             if (token.isNullOrBlank()) {
                 _state.value = SessionState.Onboarding
