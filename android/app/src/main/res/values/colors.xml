@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream">#FFF7F2</color>
+    <color name="soft_pink">#FFDDE5</color>
+    <color name="lavender">#E8DFFF</color>
+    <color name="mint">#DFF2E7</color>
+    <color name="peach">#FFE9C9</color>
+    <color name="dark_text">#393542</color>
+    <color name="rose">#D9778F</color>
+    <color name="launcher_background">#FFF7F2</color>
+</resources>

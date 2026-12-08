@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- hanger -->
+    <path
+        android:fillColor="#D9778F"
+        android:pathData="M54,24c-6.1,0 -11,4.9 -11,11h5.4c0,-3.1 2.5,-5.6 5.6,-5.6s5.6,2.5 5.6,5.6c0,2.4 -1.5,4.4 -3.7,5.2l-1.7,0.6v4.1L26.4,58.2c-2.9,1.8 -1.9,6.2 1.5,6.2h52.2c3.4,0 4.4,-4.4 1.5,-6.2L59.4,44.9v-3.6c5.1,-1.4 8.8,-6 8.8,-11.7C68.2,29.5 61.8,24 54,24z" />
+
+    <!-- sparkle top-right -->
+    <path
+        android:fillColor="#9C84D6"
+        android:pathData="M80,22l1.8,4.6L86,28.4l-4.2,1.8L80,34.8l-1.8,-4.6L74,28.4l4.2,-1.8z" />
+
+    <!-- sparkle left -->
+    <path
+        android:fillColor="#5FA57F"
+        android:pathData="M28,70l1.5,3.8L33.3,75.3l-3.8,1.5L28,80.6l-1.5,-3.8L22.7,75.3l3.8,-1.5z" />
+
+    <!-- tiny heart -->
+    <path
+        android:fillColor="#E8A33D"
+        android:pathData="M79,68c-2.2,-2.2 -5.7,-2.2 -7.9,0c-2.2,2.2 -2.2,5.7 0,7.9l3.9,3.9l3.9,-3.9c2.3,-2.2 2.3,-5.7 0.1,-7.9z" />
+</vector>

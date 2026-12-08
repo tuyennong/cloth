@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Development prototype: the Android emulator talks to a local FastAPI server
+  over HTTP (10.0.2.2). Replace this with HTTPS-only configuration and remove
+  usesCleartextTraffic before any production release.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
