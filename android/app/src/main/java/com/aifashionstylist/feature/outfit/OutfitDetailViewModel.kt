@@ -30,7 +30,9 @@ class OutfitDetailViewModel(private val container: AppContainer) : ViewModel() {
         if (loadedId == outfitId) return
         loadedId = outfitId
         val cached = container.intents.outfit(outfitId)
-        _state.update { it.copy(outfit = cached, loading = cached == null) }
+        // Keep loading=true even with a cached outfit so the save toggle cannot
+        // act before the current favorite state has been fetched.
+        _state.update { it.copy(outfit = cached, loading = true) }
         viewModelScope.launch {
             val outfitsResult = container.stylist.outfits(48)
             val collectionResult = container.collections.collections()
@@ -62,7 +64,7 @@ class OutfitDetailViewModel(private val container: AppContainer) : ViewModel() {
     fun toggleSaved() {
         val current = _state.value
         val outfit = current.outfit ?: return
-        if (current.saving) return
+        if (current.saving || current.loading) return
         _state.update { it.copy(saving = true, error = null) }
         viewModelScope.launch {
             if (current.favoriteId != null) {

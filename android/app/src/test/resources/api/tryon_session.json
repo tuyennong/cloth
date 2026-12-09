@@ -1,0 +1,187 @@
+{
+  "id": "b8b3aef16f734c93958d47fee88a3393",
+  "status": "completed",
+  "provider": "mock",
+  "person_image_url": "/api/v1/media/person/da59ce5d87f54a75adf1c2a2b80fc0e3/e751ee5564e545ad8efb3687f2c16d73.jpg?exp=1796873731&sig=YdfBpPugzjzyQzC7bvCKFzRq15qSm4zckLm8NN0cMLg",
+  "quality": {
+    "passed": true,
+    "score": 1.0,
+    "issues": [],
+    "guidance": [
+      "Photo looks good. Clear, front-facing photos work best."
+    ],
+    "metrics": {
+      "width": 256,
+      "height": 256,
+      "brightness": 132.2,
+      "contrast": 48.6,
+      "sharpness": 1618.1
+    },
+    "checked_at": "2026-12-09T03:35:30.617609"
+  },
+  "error_message": null,
+  "garment_items": [
+    {
+      "id": "0bcd9c3bae204db99af71edea32756fd",
+      "name": "Noir Column Dress",
+      "category_slug": "dresses",
+      "category_name": "Dresses",
+      "image_url": "/api/v1/media/seed/catalog/noir-column-dress.png?exp=1796873731&sig=nDjHMID0d5PiVhez_IEVY0RdjOrnf5-JC7u35DONmQc",
+      "color_name": "black",
+      "color_hex": "#1F1E24",
+      "formality": 5,
+      "style_tags": [
+        "elegant"
+      ],
+      "source_type": "catalog",
+      "is_owned": false,
+      "brand": "Atelier Lune",
+      "price": 189.0,
+      "currency": "USD"
+    },
+    {
+      "id": "46d3bca1ebfc4588b711f2a9a1bda9bb",
+      "name": "Black Block Heels",
+      "category_slug": "shoes",
+      "category_name": "Shoes",
+      "image_url": "/api/v1/media/seed/catalog/black-block-heels.png?exp=1796873731&sig=jZ3MIWWcXhsiVaG7coXNdtqGbbaJPmojmvxu68-spjk",
+      "color_name": "black",
+      "color_hex": "#1F1E24",
+      "formality": 4,
+      "style_tags": [
+        "elegant"
+      ],
+      "source_type": "catalog",
+      "is_owned": false,
+      "brand": "Studio Sora",
+      "price": 96.0,
+      "currency": "USD"
+    },
+    {
+      "id": "73922c5ae8644aed8158f1d64a3d0b4b",
+      "name": "Mini Pink Shoulder Bag",
+      "category_slug": "bags",
+      "category_name": "Bags",
+      "image_url": "/api/v1/media/seed/catalog/mini-pink-shoulder-bag.png?exp=1796873731&sig=2lEBPb7jDnyO_euC-QE0Lp4ShjNEAdFqL4qqKFZWN3M",
+      "color_name": "soft pink",
+      "color_hex": "#FFDDE5",
+      "formality": 3,
+      "style_tags": [
+        "romantic",
+        "elegant"
+      ],
+      "source_type": "catalog",
+      "is_owned": false,
+      "brand": "Petal & Pine",
+      "price": 74.0,
+      "currency": "USD"
+    }
+  ],
+  "outfit": {
+    "id": "a93195c835274875b9c3a9c0d43a385b",
+    "name": "Work · Black Minimal",
+    "occasion": "work",
+    "style": "minimal",
+    "formality_target": 4,
+    "score": 0.9437,
+    "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the black noir column dress reads minimal and formality 4/5. It rates strongest on weather suitability (100%). the black black block heels keeps it grounded; the soft pink mini pink shoulder bag finishes the look; the palette leans on black with black.",
+    "weather": {
+      "location_name": "Ho Chi Minh City",
+      "temperature_c": 22.8,
+      "feels_like_c": 24.0,
+      "condition": "cloudy",
+      "precipitation_chance": 20,
+      "is_day": false,
+      "season": "winter",
+      "summary": "Mild and comfortable with a cloudy sky, around 23°C.",
+      "source": "mock",
+      "planned_time": null
+    },
+    "items": [
+      {
+        "slot": "dress",
+        "position": 0,
+        "item": {
+          "id": "0bcd9c3bae204db99af71edea32756fd",
+          "name": "Noir Column Dress",
+          "category_slug": "dresses",
+          "category_name": "Dresses",
+          "image_url": "/api/v1/media/seed/catalog/noir-column-dress.png?exp=1796873731&sig=nDjHMID0d5PiVhez_IEVY0RdjOrnf5-JC7u35DONmQc",
+          "color_name": "black",
+          "color_hex": "#1F1E24",
+          "formality": 5,
+          "style_tags": [
+            "elegant"
+          ],
+          "source_type": "catalog",
+          "is_owned": false,
+          "brand": "Atelier Lune",
+          "price": 189.0,
+          "currency": "USD"
+        }
+      },
+      {
+        "slot": "shoes",
+        "position": 1,
+        "item": {
+          "id": "46d3bca1ebfc4588b711f2a9a1bda9bb",
+          "name": "Black Block Heels",
+          "category_slug": "shoes",
+          "category_name": "Shoes",
+          "image_url": "/api/v1/media/seed/catalog/black-block-heels.png?exp=1796873731&sig=jZ3MIWWcXhsiVaG7coXNdtqGbbaJPmojmvxu68-spjk",
+          "color_name": "black",
+          "color_hex": "#1F1E24",
+          "formality": 4,
+          "style_tags": [
+            "elegant"
+          ],
+          "source_type": "catalog",
+          "is_owned": false,
+          "brand": "Studio Sora",
+          "price": 96.0,
+          "currency": "USD"
+        }
+      },
+      {
+        "slot": "bag",
+        "position": 2,
+        "item": {
+          "id": "73922c5ae8644aed8158f1d64a3d0b4b",
+          "name": "Mini Pink Shoulder Bag",
+          "category_slug": "bags",
+          "category_name": "Bags",
+          "image_url": "/api/v1/media/seed/catalog/mini-pink-shoulder-bag.png?exp=1796873731&sig=2lEBPb7jDnyO_euC-QE0Lp4ShjNEAdFqL4qqKFZWN3M",
+          "color_name": "soft pink",
+          "color_hex": "#FFDDE5",
+          "formality": 3,
+          "style_tags": [
+            "romantic",
+            "elegant"
+          ],
+          "source_type": "catalog",
+          "is_owned": false,
+          "brand": "Petal & Pine",
+          "price": 74.0,
+          "currency": "USD"
+        }
+      }
+    ],
+    "preview_image_url": "/api/v1/media/outfits/da59ce5d87f54a75adf1c2a2b80fc0e3/6eb28d64b2404e609413b931a2af7c81.jpg?exp=1796873731&sig=nlk8OMCECF7l7OJcUJW1QQmcU_y2EJYCKBXpyrSRU8c",
+    "is_saved": false,
+    "source": "stylist",
+    "created_at": "2026-12-09T03:35:29.248632"
+  },
+  "results": [
+    {
+      "id": "9c72dbab054242578c53df748cb9acaf",
+      "image_url": "/api/v1/media/tryon/da59ce5d87f54a75adf1c2a2b80fc0e3/66c68ba56ab147bb821db8fb141bde45.jpg?exp=1796873731&sig=XEmC4zpMJz9wMWKYXb8Yj2a7L2EnYcRG5VTaQ0LhFlk",
+      "is_saved": false,
+      "created_at": "2026-12-09T03:35:31.492651"
+    }
+  ],
+  "created_at": "2026-12-09T03:35:30.618607",
+  "updated_at": "2026-12-09T03:35:31.491671",
+  "started_at": "2026-12-09T03:35:30.635648",
+  "completed_at": "2026-12-09T03:35:31.489645",
+  "disclaimer": "This is a photo-based AI simulation, not a live fitting room. Garment detail, size and fit are not guaranteed."
+}

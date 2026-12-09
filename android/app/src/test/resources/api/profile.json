@@ -1,0 +1,40 @@
+{
+  "id": "dbfa56b1e50f458185362d6b8e44741a",
+  "display_name": "Snapshot Mia",
+  "age_group": "young_adult",
+  "avatar_url": "/api/v1/media/person/da59ce5d87f54a75adf1c2a2b80fc0e3/demo-avatar.jpg?exp=1796873729&sig=-SHme5vWTYytLBCjCipkQ6DBgutXwsep-746PuFSNwI",
+  "avatar_path": "person/da59ce5d87f54a75adf1c2a2b80fc0e3/demo-avatar.jpg",
+  "location_name": "Ho Chi Minh City",
+  "latitude": 10.7769,
+  "longitude": 106.7009,
+  "guardian_consent": false,
+  "onboarding_completed": true,
+  "measurements": {
+    "height_cm": 165,
+    "weight_kg": null,
+    "chest_cm": null,
+    "waist_cm": null,
+    "hips_cm": null,
+    "inseam_cm": null,
+    "shoe_size": 37.5,
+    "preferred_fit": "regular",
+    "notes": null,
+    "updated_at": "2026-12-09T03:35:29.131297"
+  },
+  "preferences": {
+    "styles": [
+      "minimal",
+      "romantic"
+    ],
+    "favorite_colors": [
+      "soft pink",
+      "cream"
+    ],
+    "avoid_colors": [],
+    "preferred_formality": 3,
+    "comfort_priority": 3,
+    "include_catalog": true
+  },
+  "created_at": "2026-12-09T03:35:29.045815",
+  "updated_at": "2026-12-09T03:35:29.133296"
+}

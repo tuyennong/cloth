@@ -2,12 +2,12 @@
 
 ## Tài liệu đặc tả sản phẩm và kỹ thuật
 
-**Phiên bản tài liệu:** 1.0\
+**Phiên bản tài liệu:** 1.1\
 **Loại dự án:** Ứng dụng Android native\
 **Tên sản phẩm:** AI Fashion Stylist\
 **Định hướng giao diện:** Cute Pastel -- dễ thương nhưng cao cấp\
-**Trải nghiệm cốt lõi:** Gợi ý trang phục bằng AI và thử đồ ảo dựa trên
-ảnh thật
+**Ngôn ngữ:** Tiếng Anh và Tiếng Việt\
+**Trải nghiệm cốt lõi:** Gợi ý trang phục bằng AI và thử đồ ảo 3D
 
 ------------------------------------------------------------------------
 
@@ -19,12 +19,17 @@ hoàn cảnh sử dụng, sở thích phong cách và thông tin vóc dáng do n
 dùng tự nguyện cung cấp.
 
 Người dùng có thể lưu các bộ trang phục yêu thích và xem trước trang
-phục trên ảnh của chính mình thông qua tính năng AI Virtual Try-On.
+phục dưới dạng hình 3D do AI tạo thông qua tính năng Thử đồ ảo 3D.
 
 Sản phẩm hướng đến trải nghiệm trực quan, dễ sử dụng và phù hợp với
 nhiều nhóm tuổi. Hệ thống nên ưu tiên phối đồ từ những món người dùng
 đang sở hữu, đồng thời có thể đề xuất sản phẩm từ danh mục thời trang
 trực tuyến.
+
+Người dùng được vào app ngay và có thể khám phá mọi màn hình trước khi
+chia sẻ thông tin cá nhân. Thông tin còn thiếu chỉ được hỏi sau, khi một
+chức năng cụ thể cần đến, và luôn dùng giọng điệu thân thiện, hướng tới
+việc hoàn thành.
 
 ### Nguyên tắc phát triển sản phẩm
 
@@ -32,6 +37,10 @@ trực tuyến.
     chế các đoạn văn bản dài.
 -   **Thao tác nhanh:** Các chức năng thường dùng nên thực hiện được với
     ít bước nhất có thể.
+-   **Vào app trước, hỏi sau:** Cho người dùng vào ứng dụng ngay và chỉ
+    yêu cầu thông tin khi thật sự cần cho một chức năng.
+-   **Song ngữ mặc định:** Tiếng Anh và Tiếng Việt đều là ngôn ngữ chính
+    thức trên mọi màn hình.
 -   **Dễ thương nhưng cao cấp:** Giao diện thân thiện, hiện đại, sử dụng
     màu pastel nhưng không mang cảm giác trẻ con.
 -   **Cá nhân hóa:** Gợi ý dựa trên nhóm tuổi, sở thích, tủ đồ, thời
@@ -85,23 +94,63 @@ nội dung và cách tương tác phù hợp với 7 nhóm tuổi:
 cha mẹ/người giám hộ và bảo vệ quyền riêng tư theo độ tuổi. Không công
 khai ảnh hoặc hồ sơ của trẻ em.
 
+Nhóm tuổi là tùy chọn ở lần mở đầu. Nếu chưa có, ứng dụng dùng phong
+cách và giọng điệu trung tính, phù hợp người trưởng thành, cho đến khi
+người dùng cung cấp trong đúng ngữ cảnh.
+
 ------------------------------------------------------------------------
 
 ## 3. Hành trình sử dụng chính
 
-1.  Mở ứng dụng và chọn nhóm tuổi.
-2.  Chọn phong cách yêu thích và màu sắc ưu tiên.
-3.  Có thể nhập thông tin vóc dáng và chọn ảnh đại diện hoặc avatar.
-4.  Cho phép truy cập vị trí hoặc chọn địa điểm thủ công để lấy dữ liệu
-    thời tiết.
-5.  Thêm quần áo vào tủ đồ số bằng camera, thư viện ảnh hoặc danh mục
-    ảo.
-6.  Chọn hoàn cảnh sử dụng hoặc để ứng dụng đề xuất.
-7.  Tạo từ 5--10 gợi ý phối đồ.
-8.  Xem lý do AI đề xuất từng bộ trang phục.
-9.  Lưu outfit, thay một món đồ hoặc thử đồ bằng ảnh cá nhân.
-10. Lưu kết quả thử đồ hoặc chia sẻ sau khi kiểm tra cài đặt quyền riêng
-    tư.
+Ứng dụng theo hướng **vào app trước**: người dùng mới được đưa thẳng vào
+ứng dụng và có thể khám phá trước khi cung cấp bất kỳ thông tin cá nhân
+nào. Việc khai báo được thực hiện **dần dần**, chỉ khi một chức năng thực
+sự cần đến.
+
+1.  Mở ứng dụng và vào thẳng Trang chủ ở Guest Mode với hồ sơ mẫu và sở
+    thích mặc định.
+2.  Xem tủ đồ, danh mục sản phẩm và các gợi ý outfit.
+3.  Thêm quần áo vào tủ đồ số bằng camera, thư viện ảnh hoặc danh mục ảo.
+4.  Chọn hoàn cảnh sử dụng hoặc để ứng dụng đề xuất.
+5.  Tạo từ 5--10 gợi ý phối đồ.
+6.  Xem lý do AI đề xuất từng bộ trang phục.
+7.  Lưu outfit hoặc thay một món đồ.
+8.  Bấm **Tạo bản 3D** để tạo hình thử đồ 3D. Nếu thiếu thông tin cần
+    thiết, ứng dụng hiển thị một bước khai báo ngắn, thân thiện và chỉ hỏi
+    đúng thông tin đó.
+9.  Xem kết quả 3D; lưu hoặc xóa.
+10. Chỉ chia sẻ kết quả sau khi kiểm tra cài đặt quyền riêng tư.
+
+### 3.1. Nguyên tắc khai báo dần
+
+-   Không có màn hình onboarding bắt buộc. Nhóm tuổi, phong cách, màu sắc,
+    thông tin vóc dáng, ảnh cá nhân và vị trí đều là tùy chọn ở lần mở
+    đầu.
+-   Chỉ hỏi một thông tin khi người dùng bắt đầu thao tác cần đến nó.
+-   Lần tạo bản 3D đầu tiên là luồng duy nhất có thể yêu cầu bổ sung
+    thông tin còn thiếu trước khi tiếp tục. Ở các chức năng khác, lời nhắc
+    chỉ là gợi ý tùy chọn và người dùng vẫn tiếp tục được với giá trị mặc
+    định.
+-   Hỏi từng thông tin một, giải thích ngắn gọn lợi ích và cho biết còn
+    bao nhiêu bước.
+-   Cho phép **Để sau** với thông tin không bắt buộc, và nhắc hoàn thiện
+    trong mục Cá nhân.
+-   Không chặn việc xem tủ đồ hay tạo outfit chỉ vì hồ sơ chưa đầy đủ;
+    dùng giá trị mặc định hợp lý thay thế.
+
+### 3.2. Giọng điệu thông báo
+
+Các lời nhắc thiếu thông tin phải tạo cảm giác đang tiến gần đích, không
+phải lệnh yêu cầu.
+
+-   Nên dùng: "Chỉ còn 1 bước nữa thôi!", "Sắp xong rồi --- thêm ảnh để
+    xem bản 3D nhé.", "Đã xong 1/2 bước".
+-   Tránh dùng: "Bắt buộc", "Bạn phải", "Không hợp lệ", "Hoàn thiện hồ sơ
+    để tiếp tục".
+-   Ví dụ tiếng Anh: "Just one more step!", "Almost there --- add a photo
+    to see your 3D look.", "1 of 2 done".
+-   Luôn đi kèm thông tin còn thiếu với lợi ích mà nó mang lại và một lựa
+    chọn nhẹ nhàng như **Để sau**.
 
 ------------------------------------------------------------------------
 
@@ -153,25 +202,51 @@ Sử dụng thanh điều hướng dưới cùng gồm 5 mục:
 Chức năng tìm kiếm sản phẩm thời trang trực tuyến được đặt trong mục
 **Wardrobe**, không cần tạo tab riêng.
 
+### 4.6. Ngôn ngữ và bản địa hóa
+
+Ứng dụng phát hành bằng **Tiếng Anh và Tiếng Việt**.
+
+-   Ngôn ngữ mặc định theo cài đặt thiết bị; nếu không phải tiếng Anh
+    hoặc tiếng Việt thì dùng tiếng Anh.
+-   Có nút chuyển ngôn ngữ ở màn hình chào mừng và trong **Cá nhân →
+    Cài đặt**, áp dụng ngay không cần khởi động lại ứng dụng.
+-   Toàn bộ chuỗi giao diện nằm trong resource
+    (`values/strings.xml`, `values-vi/strings.xml`). Không hard-code chữ
+    trong màn hình.
+-   Giọng điệu ở mục 3.2 phải được thể hiện tự nhiên ở cả hai ngôn ngữ,
+    không dịch máy móc theo giọng yêu cầu.
+-   Ngày, số, số đo và đơn vị hiển thị theo ngôn ngữ đã chọn.
+-   Nội dung do backend tạo (giải thích của AI, nhãn danh mục) được gọi
+    kèm `Accept-Language` và trả về đúng ngôn ngữ khi được hỗ trợ.
+
+
 ------------------------------------------------------------------------
 
 ## 5. Các màn hình chính
 
-### 5.1. Splash và Onboarding
+### 5.1. Lần mở đầu và khai báo dần
 
-Các màn hình và bước:
+-   Splash → vào thẳng **Trang chủ**. Không có wizard onboarding bắt
+    buộc.
+-   Khách mới bắt đầu với hồ sơ mẫu, avatar mẫu và sở thích mặc định để
+    mọi màn hình dùng được ngay.
+-   Ngôn ngữ lấy theo locale của thiết bị (Tiếng Anh hoặc Tiếng Việt) và
+    có thể đổi bất cứ lúc nào.
+-   Thông tin hồ sơ được thu thập sau, đúng ngữ cảnh, chỉ khi chức năng
+    cần. Ví dụ:
+    -   Vị trí → khi người dùng mở thời tiết hoặc yêu cầu gợi ý theo thời
+        tiết.
+    -   Hoàn cảnh và phong cách → trong Stylist khi tạo outfit.
+    -   Ảnh, dáng người và số đo → khi người dùng tạo bản 3D lần đầu.
+-   Chỉ lần tạo bản 3D đầu tiên mới có thể yêu cầu bổ sung thông tin còn
+    thiếu trước khi tiếp tục. Các lời nhắc khác chỉ là tùy chọn và có thể
+    bỏ qua.
+-   Mỗi bước khai báo theo ngữ cảnh chỉ hỏi một câu, hiển thị tiến độ
+    ("Chỉ còn 1 bước nữa thôi"), giải thích lợi ích trong một dòng và có
+    **Để sau** khi có thể.
+-   Thẻ **Hoàn thiện hồ sơ** trên Trang chủ và Cá nhân liệt kê các mục
+    tùy chọn còn thiếu nhưng không chặn việc dùng app.
 
--   Màn hình chào mừng
--   Chọn nhóm tuổi
--   Chọn phong cách yêu thích
--   Chọn màu sắc yêu thích
--   Nhập thông tin vóc dáng (không bắt buộc)
--   Chọn ảnh đại diện hoặc avatar (không bắt buộc)
--   Xin quyền truy cập vị trí
--   Chuyển đến trang chủ
-
-Người dùng có thể bỏ qua thông tin cá nhân không bắt buộc và sử dụng
-avatar mẫu.
 
 ### 5.2. Trang chủ -- Home
 
@@ -183,8 +258,13 @@ Hiển thị:
 -   Nút **Try This Outfit**
 -   Các lựa chọn hoàn cảnh: Work, School, Date, Party, Travel, Everyday
 -   Các thẻ gợi ý outfit khác
+-   Thẻ **Hoàn thiện hồ sơ** cho các mục tùy chọn còn thiếu, chỉ hiện khi
+    thật sự cần
 
-Trang chủ cần trả lời được câu hỏi: "Hôm nay tôi nên mặc gì?"
+Trang chủ cần trả lời được câu hỏi: "Hôm nay tôi nên mặc gì?" Đây là màn
+hình đầu tiên sau khi mở app và phải dùng được đầy đủ mà không cần khai
+báo hồ sơ.
+
 
 ### 5.3. Tủ đồ -- Wardrobe
 
@@ -231,23 +311,32 @@ Kết quả:
 Hệ thống cần hạn chế việc liên tục đề xuất các bộ trang phục gần như
 giống nhau.
 
-### 5.5. Thử đồ ảo -- Virtual Try-On
+### 5.5. Thử đồ ảo 3D -- 3D Virtual Try-On
 
 Quy trình:
 
-1.  Chọn hoặc tải ảnh cá nhân lên.
-2.  Kiểm tra chất lượng và tính phù hợp của ảnh.
-3.  Chọn outfit hoặc từng món quần áo.
-4.  Bắt đầu tạo ảnh.
-5.  Hiển thị tiến trình và trạng thái xử lý.
-6.  Hiển thị ảnh kết quả.
-7.  Cho phép thay món đồ và tạo lại ảnh.
-8.  Lưu hoặc xóa kết quả.
+1.  Từ một outfit hoặc tab Try On, bấm **Tạo bản 3D**.
+2.  Nếu thiếu thông tin cần thiết, hiển thị bước khai báo ngắn chỉ hỏi
+    đúng thông tin cho bản 3D đó (ví dụ ảnh toàn thân hoặc dáng người cơ
+    bản). Dùng lời nhắc kiểu "Chỉ còn 1 bước nữa thôi!" và cho **Để sau**
+    với mục tùy chọn.
+3.  Chọn hoặc tải ảnh cá nhân lên.
+4.  Kiểm tra chất lượng và tính phù hợp của ảnh.
+5.  Chọn outfit hoặc từng món quần áo.
+6.  Bắt đầu tạo ảnh.
+7.  Hiển thị tiến trình và trạng thái xử lý.
+8.  Hiển thị ảnh xem trước dạng 3D.
+9.  Cho phép thay món đồ và tạo lại ảnh.
+10. Lưu hoặc xóa kết quả.
 
-Đây là tính năng **mô phỏng bằng AI dựa trên ảnh**, không phải phòng thử
-đồ 3D trực tiếp. Việc thay một món đồ có thể cần tạo ảnh lại. Kết quả có
-thể không giữ được mọi chi tiết của trang phục và không được xem là dự
-đoán chính xác về kích cỡ hoặc độ vừa vặn.
+Bản 3D là **hình ảnh mô phỏng 3D do AI tạo**, không phải phòng thử đồ trực
+tiếp và không được xem là dự đoán chính xác về kích cỡ hoặc độ vừa vặn.
+Việc thay một món đồ có thể cần tạo ảnh lại; kết quả có thể không giữ được
+mọi chi tiết của trang phục.
+
+Ảnh cá nhân và thông tin vóc dáng chỉ được hỏi tại bước này, không hỏi khi
+mới vào app.
+
 
 ### 5.6. Hồ sơ cá nhân -- Profile
 
@@ -259,6 +348,7 @@ Bao gồm:
 -   Sở thích phong cách
 -   Màu sắc yêu thích
 -   Kiểu dáng và mức độ thoải mái ưu tiên
+-   Ngôn ngữ (Tiếng Anh / Tiếng Việt)
 -   Outfit đã lưu
 -   Cài đặt quyền riêng tư và ảnh
 -   Cài đặt tài khoản
@@ -275,8 +365,11 @@ Bao gồm:
                                                   nhập/đăng xuất ở phiên
                                                   bản sau
 
-  ONB                     Khởi tạo hồ sơ          Nhóm tuổi, phong cách,
-                                                  màu sắc, avatar, vị trí
+  ONB                     Khai báo dần            Nhắc theo ngữ cảnh cho
+                                                  ngôn ngữ, vị trí, phong
+                                                  cách, avatar, ảnh và
+                                                  thông tin vóc dáng chỉ
+                                                  khi chức năng cần
 
   PROF                    Hồ sơ                   Thông tin cá nhân, số
                                                   đo tùy chọn, sở thích
@@ -299,9 +392,10 @@ Bao gồm:
                                                   thích, đa dạng hóa và
                                                   thay thế món đồ
 
-  VTO                     Thử đồ ảo               Tải ảnh, kiểm tra, tạo
-                                                  ảnh, theo dõi trạng
-                                                  thái, lưu/xóa kết quả
+  VTO                     Thử đồ ảo 3D            Tải ảnh, kiểm tra, tạo
+                                                  ảnh xem trước 3D, theo
+                                                  dõi trạng thái, lưu/xóa
+                                                  kết quả
 
   COL                     Bộ sưu tập              Lịch sử outfit, yêu
                                                   thích, kết quả thử đồ
@@ -317,6 +411,10 @@ Bao gồm:
 Trong bản thử nghiệm đầu tiên, sử dụng **Guest Mode -- Chế độ khách**.
 Thiết kế cấu trúc dữ liệu để hồ sơ khách có thể được liên kết với tài
 khoản đăng ký trong tương lai.
+
+Guest Mode không được yêu cầu wizard khai báo. Phiên khách được tạo âm
+thầm ở lần mở đầu và người dùng đi thẳng vào Trang chủ. Mức độ đầy đủ của
+hồ sơ được theo dõi riêng và bổ sung dần.
 
 Các lựa chọn ở giai đoạn sau:
 
@@ -387,7 +485,7 @@ Cần sử dụng API được cấp phép, danh mục có quyền sử dụng h
 liệu được cho phép. Không mặc định rằng có thể thu thập dữ liệu bằng
 cách scrape mọi website bán hàng.
 
-### 7.6. Quy trình xử lý thử đồ ảo
+### 7.6. Quy trình xử lý thử đồ ảo 3D
 
 1.  Nhận ảnh tải lên thông qua API bảo mật.
 2.  Kiểm tra định dạng, dung lượng, kích thước và chất lượng ảnh.
@@ -401,6 +499,23 @@ cách scrape mọi website bán hàng.
 Nên sử dụng tác vụ bất đồng bộ cho quá trình tạo ảnh. Ứng dụng Android
 cần hiển thị các trạng thái như đang chờ, đang xử lý, hoàn thành và thất
 bại.
+
+### 7.7. Ngôn ngữ, bản địa hóa và nội dung chữ
+
+-   Phát hành Tiếng Anh và Tiếng Việt ngay từ đầu. Cả hai ngang hàng:
+    không màn hình nào chỉ có một ngôn ngữ.
+-   Lưu chuỗi trong `values/strings.xml` (Tiếng Anh) và
+    `values-vi/strings.xml` (Tiếng Việt).
+-   Mặc định theo locale thiết bị; nếu không phải tiếng Anh hoặc tiếng
+    Việt thì dùng tiếng Anh.
+-   Có nút chuyển ngôn ngữ trong app, đổi giao diện ngay và ghi nhớ lựa
+    chọn.
+-   Áp dụng giọng điệu thân thiện ở mục 3.2 bằng cả hai ngôn ngữ cho mọi
+    lời nhắc thiếu thông tin.
+-   Gửi `Accept-Language` khi gọi API để phần giải thích của AI và nhãn
+    hiển thị trả về đúng ngôn ngữ đã chọn.
+-   Bản địa hóa định dạng ngày, giờ, số và số đo.
+-   Kiểm tra cả hai ngôn ngữ về tràn chữ, xuống dòng và nút bị cắt.
 
 ------------------------------------------------------------------------
 
@@ -418,6 +533,15 @@ Công nghệ đề xuất:
 -   Kotlin Coroutines và Flow
 -   Room để lưu dữ liệu cục bộ khi cần
 -   Coil để tải hình ảnh
+
+Yêu cầu bản địa hóa:
+
+-   `res/values/strings.xml` cho Tiếng Anh và `res/values-vi/strings.xml`
+    cho Tiếng Việt.
+-   Dùng `stringResource()` trong Compose, không hard-code chữ.
+-   Lưu ngôn ngữ đã chọn trong DataStore và áp dụng qua
+    `AppCompatDelegate` hoặc lớp bọc locale của Compose.
+-   Đồng bộ ngôn ngữ với backend theo cài đặt của app.
 
 Cấu trúc source Android đề xuất:
 
@@ -491,7 +615,7 @@ backend/
 -   Dùng mô hình Vision để hiểu hình ảnh và trích xuất thuộc tính quần
     áo.
 -   Dùng mô hình hoặc dịch vụ Virtual Try-On chuyên dụng để tạo ảnh thử
-    đồ.
+    đồ 3D.
 -   Giữ toàn bộ API key bí mật ở backend, tuyệt đối không nhúng vào APK
     Android.
 -   Không cố chạy mô hình tạo ảnh lớn trực tiếp trên điện thoại trong
@@ -558,11 +682,20 @@ Tất cả endpoint phải kiểm tra dữ liệu đầu vào, quyền truy cậ
 sở hữu. Không cho phép người dùng truy cập tủ đồ hoặc ảnh riêng tư của
 người khác chỉ bằng cách đoán ID.
 
+Ngôn ngữ: client gửi `Accept-Language: en` hoặc `Accept-Language: vi`.
+Backend dùng giá trị này cho thông báo, giải thích của AI và nhãn danh
+mục. Nội dung do người dùng tạo không bị dịch.
+
+Mức độ đầy đủ hồ sơ: trả về các trường tùy chọn còn thiếu để app nhắc
+đúng ngữ cảnh trước khi tạo bản 3D, mà không chặn việc xem bình thường.
+
 ------------------------------------------------------------------------
 
 ## 11. Quyền riêng tư, bảo mật và an toàn
 
 -   Chỉ yêu cầu quyền camera, thư viện ảnh và vị trí khi thực sự cần.
+    Giải thích lợi ích trong một dòng và dùng giọng điệu tiến độ thân
+    thiện.
 -   Cho phép sử dụng ứng dụng mà không cần tải ảnh cá nhân.
 -   Cung cấp avatar mẫu hoặc chế độ demo.
 -   Sử dụng HTTPS cho toàn bộ giao tiếp mạng.
@@ -596,9 +729,14 @@ Mỗi màn hình quan trọng cần xử lý các trạng thái:
 -   Đang xử lý
 -   Tạo ảnh thất bại
 -   Đã đạt giới hạn sử dụng
+-   Thiếu thông tin (hiển thị như một bước tiến độ thân thiện, không phải
+    lỗi)
 
 Nếu AI xử lý lâu, cần hiển thị tiến trình rõ ràng và cho phép người dùng
 rời màn hình rồi quay lại phiên xử lý.
+
+Trạng thái thiếu thông tin phải theo giọng điệu ở mục 3.2 và có đủ cả
+Tiếng Anh lẫn Tiếng Việt.
 
 ------------------------------------------------------------------------
 
@@ -614,9 +752,11 @@ Virtual Try-On có thể được tích hợp thay vì tự xây dựng từ đ�
                                                      system, navigation,
                                                      FastAPI, database
 
-  Onboarding và giao                       Tuần 3--4 Onboarding, Home,
-  diện chính                                         Profile, giao diện
-                                                     Wardrobe, Guest Mode
+  Onboarding và giao                       Tuần 3--4 Trang chủ vào thẳng,
+  diện chính                                         khai báo dần, Profile,
+                                                     giao diện Wardrobe,
+                                                     Guest Mode, chuỗi
+                                                     Tiếng Anh/Tiếng Việt
 
   Thời tiết và tủ đồ                       Tuần 5--6 Tích hợp thời tiết,
                                                      tải ảnh từ camera/thư
@@ -641,16 +781,16 @@ tùy kinh nghiệm và nhà cung cấp dịch vụ thử đồ được lựa ch
 
 ### Phạm vi các phiên bản
 
-**Phiên bản 1.0** - Guest Mode - Onboarding và hồ sơ - Thời tiết - Tủ đồ
-số - Gợi ý outfit bằng AI - Thử đồ bằng ảnh thông qua dịch vụ tích hợp -
-Yêu thích và lưu kết quả
+**Phiên bản 1.0** - Guest Mode - Trang chủ vào thẳng với khai báo dần -
+Tiếng Anh và Tiếng Việt - Thời tiết - Tủ đồ số - Gợi ý outfit bằng AI -
+Thử đồ ảo 3D thông qua dịch vụ tích hợp - Yêu thích và lưu kết quả
 
 **Phiên bản 1.1** - Cải thiện chức năng thay món đồ - Mở rộng tìm kiếm
 catalog trực tuyến - Đăng ký và liên kết tài khoản - Cải thiện gợi ý dựa
 trên phản hồi người dùng
 
-**Phiên bản 2.0** - Nghiên cứu trải nghiệm avatar 3D - Khám phá mô phỏng
-chất liệu/trang phục - Cá nhân hóa nâng cao và phân tích tủ đồ
+**Phiên bản 2.0** - Trải nghiệm avatar 3D phong phú hơn - Khám phá mô
+phỏng chất liệu/trang phục - Cá nhân hóa nâng cao và phân tích tủ đồ
 
 ------------------------------------------------------------------------
 
@@ -658,7 +798,10 @@ chất liệu/trang phục - Cá nhân hóa nâng cao và phân tích tủ đồ
 
 ### Kiểm thử Android
 
--   Điều hướng onboarding
+-   Lần mở đầu vào thẳng Trang chủ, không có bước khai báo bắt buộc
+-   Lời nhắc khai báo chỉ xuất hiện khi chức năng cần
+-   Lời nhắc thiếu thông tin dùng giọng tiến độ thân thiện
+-   Độ phủ chuỗi và bố cục ở cả Tiếng Anh và Tiếng Việt
 -   Chỉnh sửa hồ sơ
 -   Thêm/sửa/xóa món đồ trong tủ
 -   Trạng thái offline và quyền truy cập
@@ -718,6 +861,12 @@ Cần xác nhận các lựa chọn sau trước khi triển khai:
 -   Tích hợp Firebase Authentication ngay từ đầu.
 -   Tự xây dựng đăng nhập email/số điện thoại bằng FastAPI.
 
+### 5. Ngôn ngữ
+
+-   Phát hành Tiếng Anh và Tiếng Việt cùng lúc, mặc định theo locale
+    thiết bị.
+-   Chỉ làm Tiếng Anh trước, thêm Tiếng Việt sau (không khuyến nghị).
+
 ### Cấu hình mặc định đề xuất cho bản thử nghiệm đầu tiên
 
 -   Chạy FastAPI trực tiếp trên Windows.
@@ -734,15 +883,19 @@ Bản prototype được xem là đủ điều kiện đánh giá nội bộ khi
 
 -   Ứng dụng Android khởi động và điều hướng hoạt động.
 -   Design system Cute Pastel được áp dụng nhất quán.
--   Người dùng có thể hoàn thành onboarding bằng Guest Mode.
+-   Khách mới vào thẳng Trang chủ, không có bước onboarding bắt buộc.
+-   Thông tin hồ sơ còn thiếu chỉ được hỏi khi chức năng cần, với giọng
+    điệu tiến độ thân thiện.
 -   Người dùng có thể xem và chỉnh sửa hồ sơ cơ bản.
 -   Người dùng có thể thêm, xem, sửa và xóa món đồ trong tủ.
 -   Ứng dụng lấy được thông tin thời tiết hoặc hiển thị phương án dự
     phòng phù hợp.
 -   Stylist có thể trả về danh sách outfit gợi ý.
 -   Người dùng có thể lưu và xem lại outfit yêu thích.
--   Ứng dụng có thể gửi yêu cầu thử đồ và hiển thị trạng thái xử lý/kết
-    quả.
+-   Ứng dụng có thể tạo bản 3D, hiển thị trạng thái xử lý/kết quả và hỏi
+    thông tin ảnh/vóc dáng còn thiếu đúng tại thời điểm đó.
+-   Toàn bộ giao diện có đủ Tiếng Anh và Tiếng Việt, kèm nút chuyển ngôn
+    ngữ trong app.
 -   Backend kiểm tra dữ liệu đầu vào và quyền sở hữu dữ liệu.
 -   Có hướng dẫn cài đặt để một lập trình viên khác có thể chạy dự án.
 -   Các giới hạn AI và cách xử lý quyền riêng tư được ghi rõ.
@@ -780,15 +933,17 @@ Bản prototype được xem là đủ điều kiện đánh giá nội bộ khi
 
 ## 18. Các bước triển khai tiếp theo
 
-1.  Chốt 4 quyết định của Sprint 0.
+1.  Chốt 5 quyết định của Sprint 0.
 2.  Tạo dự án Android bằng Kotlin và Jetpack Compose.
 3.  Tạo bộ khung Backend bằng FastAPI.
 4.  Thống nhất API contract và mô hình database.
-5.  Xây dựng design tokens và thanh điều hướng dưới cùng.
-6.  Làm màn hình Home với dữ liệu mẫu.
+5.  Xây dựng design tokens, thanh điều hướng dưới cùng và resource chuỗi
+    Tiếng Anh/Tiếng Việt.
+6.  Làm màn hình Home với dữ liệu mẫu, mở được ngay sau khi khởi động.
 7.  Kết nối Android với backend chạy cục bộ.
 8.  Hoàn thiện CRUD cho Wardrobe trước khi tích hợp các dịch vụ AI nâng
     cao.
+9.  Thêm bước nhắc khai báo theo ngữ cảnh cho lần tạo bản 3D đầu tiên.
 
 **Nguyên tắc triển khai quan trọng:** phát triển và kiểm thử theo từng
 phần nhỏ có thể chạy được. Hãy đảm bảo phiên bản đầu tiên chạy ổn định

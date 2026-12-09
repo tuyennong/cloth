@@ -5,6 +5,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aifashionstylist.core.di.AppContainer
 import com.aifashionstylist.core.network.ApiConfig
+import com.aifashionstylist.core.network.ApiException
 import com.aifashionstylist.data.model.GuestCreateRequest
 import com.aifashionstylist.data.model.MeasurementsIn
 import com.aifashionstylist.data.model.MetaResponse
@@ -15,6 +16,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
 
 data class OnboardingState(
     val step: Int = 0,
@@ -173,6 +175,7 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
         if (_state.value.saving) return
         _state.update { it.copy(saving = true, error = null) }
         viewModelScope.launch {
+            if (!probeServer()) return@launch
             val draft = _state.value
             val request = GuestCreateRequest(
                 displayName = draft.displayName.trim().ifBlank { null },
@@ -182,14 +185,21 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
                 favoriteColors = draft.favoriteColors.toList().ifEmpty { null },
                 locationName = draft.location.trim().ifBlank { null },
             )
-            val created = container.session.createGuest(request)
+            val created = withTimeoutOrNull(30_000) {
+                container.session.createGuest(request)
+            }
+            if (created == null) {
+                showCreateFailure(
+                    ApiException(
+                        "NETWORK_ERROR",
+                        "The ${ApiConfig.display()} server didn't answer in time. Please check the address and try again.",
+                    ),
+                    "Could not create your profile.",
+                )
+                return@launch
+            }
             if (created.isFailure) {
-                _state.update {
-                    it.copy(
-                        saving = false,
-                        error = created.exceptionOrNull()?.message ?: "Could not create your profile.",
-                    )
-                }
+                showCreateFailure(created.exceptionOrNull(), "Could not create your profile.")
                 return@launch
             }
 
@@ -205,18 +215,55 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
         if (_state.value.saving) return
         _state.update { it.copy(saving = true, error = null) }
         viewModelScope.launch {
-            val created = container.session.createGuest(GuestCreateRequest(seedDemo = true))
+            if (!probeServer()) return@launch
+            val created = withTimeoutOrNull(30_000) {
+                container.session.createGuest(GuestCreateRequest(seedDemo = true))
+            }
+            if (created == null) {
+                showCreateFailure(
+                    ApiException(
+                        "NETWORK_ERROR",
+                        "The ${ApiConfig.display()} server didn't answer in time. Please check the address and try again.",
+                    ),
+                    "Could not start the demo.",
+                )
+                return@launch
+            }
             if (created.isFailure) {
-                _state.update {
-                    it.copy(
-                        saving = false,
-                        error = created.exceptionOrNull()?.message ?: "Could not start the demo.",
-                    )
-                }
+                showCreateFailure(created.exceptionOrNull(), "Could not start the demo.")
                 return@launch
             }
             reset()
             onFinished()
+        }
+    }
+
+    /**
+     * Quick reachability check so a wrong server address fails in a few seconds
+     * with the server dialog instead of leaving the user on a spinner.
+     */
+    private suspend fun probeServer(): Boolean {
+        val result = withTimeoutOrNull(6_000) { container.meta.meta() }
+        if (result != null && result.isSuccess) return true
+        val failure = result?.exceptionOrNull() ?: ApiException(
+            "NETWORK_ERROR",
+            "I can't reach the stylist at ${ApiConfig.display()}. Check that the backend is running and that this phone is on the same Wi-Fi, then try again — or change the server address.",
+        )
+        showCreateFailure(failure, "Could not reach the stylist.")
+        return false
+    }
+
+    private fun showCreateFailure(failure: Throwable?, fallback: String) {
+        val message = failure?.message ?: fallback
+        val network = (failure as? ApiException)?.code == "NETWORK_ERROR"
+        _state.update {
+            it.copy(
+                saving = false,
+                error = message,
+                serverDialogOpen = network,
+                serverMessage = if (network) message else null,
+                serverMessageIsError = network,
+            )
         }
     }
 

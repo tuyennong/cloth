@@ -1,0 +1,145 @@
+{
+  "slot": "dress",
+  "options": [
+    {
+      "item": {
+        "id": "784b0a71e9054822a17f099427d7a72f",
+        "name": "Blush Wrap Dress",
+        "category_slug": "dresses",
+        "category_name": "Dresses",
+        "image_url": "/api/v1/media/seed/garments/blush-wrap-dress.png?exp=1796873730&sig=RlYPosenDvOkyf9mbmORTKYrkdSJ0Jm6ata5Y3fWe_U",
+        "color_name": "soft pink",
+        "color_hex": "#FFDDE5",
+        "formality": 3,
+        "style_tags": [
+          "romantic",
+          "elegant"
+        ],
+        "source_type": "real",
+        "is_owned": true,
+        "brand": "Atelier Lune",
+        "price": null,
+        "currency": "USD"
+      },
+      "score": 0.8831,
+      "reason": "Closer to your favourite colours and fit preferences."
+    },
+    {
+      "item": {
+        "id": "56a6a05d8aaf46d6b6b0a94542eb4bd3",
+        "name": "Blush Wrap Dress",
+        "category_slug": "dresses",
+        "category_name": "Dresses",
+        "image_url": "/api/v1/media/seed/catalog/blush-wrap-dress.png?exp=1796873730&sig=uqJ5NmQEqa2FuTrUFn63haLOBLARpMcFLqsWbxuP-p4",
+        "color_name": "soft pink",
+        "color_hex": "#FFDDE5",
+        "formality": 3,
+        "style_tags": [
+          "romantic",
+          "elegant"
+        ],
+        "source_type": "catalog",
+        "is_owned": false,
+        "brand": "Atelier Lune",
+        "price": 128.0,
+        "currency": "USD"
+      },
+      "score": 0.8831,
+      "reason": "Closer to your favourite colours and fit preferences."
+    },
+    {
+      "item": {
+        "id": "6159c76519824bb78201b924f6172992",
+        "name": "Lavender Slip Dress",
+        "category_slug": "dresses",
+        "category_name": "Dresses",
+        "image_url": "/api/v1/media/seed/garments/lavender-slip-dress.png?exp=1796873730&sig=jnZb-XRRDSXhmnbhSY7AAwYQM0qP_quzHjf_-MmG1AM",
+        "color_name": "lavender",
+        "color_hex": "#E8DFFF",
+        "formality": 4,
+        "style_tags": [
+          "elegant",
+          "minimal"
+        ],
+        "source_type": "real",
+        "is_owned": true,
+        "brand": "Studio Sora",
+        "price": null,
+        "currency": "USD"
+      },
+      "score": 0.8814,
+      "reason": "A stronger formality match for this occasion."
+    },
+    {
+      "item": {
+        "id": "16d9cca6c11942daaf682ece9e25c0d6",
+        "name": "Lavender Slip Dress",
+        "category_slug": "dresses",
+        "category_name": "Dresses",
+        "image_url": "/api/v1/media/seed/catalog/lavender-slip-dress.png?exp=1796873730&sig=_cjDtbDHN1qU7hl0q8HawcskBe_w9ZpWWuyRwZ1WqNc",
+        "color_name": "lavender",
+        "color_hex": "#E8DFFF",
+        "formality": 4,
+        "style_tags": [
+          "elegant",
+          "minimal"
+        ],
+        "source_type": "catalog",
+        "is_owned": false,
+        "brand": "Studio Sora",
+        "price": 142.0,
+        "currency": "USD"
+      },
+      "score": 0.8814,
+      "reason": "A stronger formality match for this occasion."
+    },
+    {
+      "item": {
+        "id": "4efccf5cdd8941eabaa0103fafcf945a",
+        "name": "Mint Day Dress",
+        "category_slug": "dresses",
+        "category_name": "Dresses",
+        "image_url": "/api/v1/media/seed/garments/mint-day-dress.png?exp=1796873730&sig=y4QHLmr5HRCYcuoKAEEkg_jSO14feH0CUiow-UyhWSU",
+        "color_name": "mint",
+        "color_hex": "#DFF2E7",
+        "formality": 2,
+        "style_tags": [
+          "casual",
+          "bohemian"
+        ],
+        "source_type": "real",
+        "is_owned": true,
+        "brand": "Petal & Pine",
+        "price": null,
+        "currency": "USD"
+      },
+      "score": 0.8599,
+      "reason": "A stronger formality match for this occasion."
+    },
+    {
+      "item": {
+        "id": "d5a55249cce14916876d89c4f4c540bc",
+        "name": "Mint Day Dress",
+        "category_slug": "dresses",
+        "category_name": "Dresses",
+        "image_url": "/api/v1/media/seed/catalog/mint-day-dress.png?exp=1796873730&sig=7Vh5VioDqE7DCr3YNE_fU-vp-zOsROBWikhYHTn07Qs",
+        "color_name": "mint",
+        "color_hex": "#DFF2E7",
+        "formality": 2,
+        "style_tags": [
+          "casual",
+          "bohemian"
+        ],
+        "source_type": "catalog",
+        "is_owned": false,
+        "brand": "Petal & Pine",
+        "price": 84.0,
+        "currency": "USD"
+      },
+      "score": 0.8599,
+      "reason": "A stronger formality match for this occasion."
+    }
+  ],
+  "updated_outfit": null,
+  "disclaimer": "AI Stylist suggestions and virtual try-on previews are visual simulations. They are not a guarantee of fit, size, fabric behaviour or exact appearance."
+}

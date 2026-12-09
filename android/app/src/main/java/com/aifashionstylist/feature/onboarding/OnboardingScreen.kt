@@ -224,6 +224,19 @@ fun OnboardingFlow(onFinished: () -> Unit) {
             onDismiss = viewModel::closeServerDialog,
         )
     }
+
+    if (state.error != null && !state.serverDialogOpen) {
+        AlertDialog(
+            onDismissRequest = viewModel::clearError,
+            title = { Text("Couldn't finish that", style = MaterialTheme.typography.titleLarge) },
+            text = { Text(state.error.orEmpty(), style = MaterialTheme.typography.bodyMedium) },
+            confirmButton = {
+                TextButton(onClick = viewModel::clearError) { Text("OK") }
+            },
+            shape = MaterialTheme.shapes.large,
+            containerColor = MaterialTheme.colorScheme.surface,
+        )
+    }
 }
 
 @Composable

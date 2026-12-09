@@ -1,0 +1,14 @@
+{
+  "styles": [
+    "minimal",
+    "romantic"
+  ],
+  "favorite_colors": [
+    "soft pink",
+    "cream"
+  ],
+  "avoid_colors": [],
+  "preferred_formality": 3,
+  "comfort_priority": 3,
+  "include_catalog": true
+}
