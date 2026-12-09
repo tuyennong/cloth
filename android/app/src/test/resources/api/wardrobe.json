@@ -1,0 +1,333 @@
+{
+  "items": [
+    {
+      "id": "1c2e65a41bc24127812f384aabe786a7",
+      "name": "Lilac Knit Sweater",
+      "category_slug": "tops",
+      "category_name": "Tops",
+      "category_icon": "👕",
+      "image_url": "/api/v1/media/seed/garments/lilac-knit-sweater.png?exp=1796873729&sig=bv9bQlC1yWiVf9girwvhF_3OlEggQQ5ZFTuMr6aW5ZA",
+      "color_name": "lavender",
+      "color_hex": "#E8DFFF",
+      "pattern": "solid",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "style_tags": [
+        "romantic",
+        "minimal"
+      ],
+      "formality": 2,
+      "source_type": "real",
+      "is_owned": true,
+      "brand": "Petal & Pine",
+      "price": null,
+      "currency": "USD",
+      "product_url": null,
+      "notes": "Demo wardrobe item. Replace with your own photos any time.",
+      "catalog_item_id": null,
+      "is_archived": false,
+      "created_at": "2026-12-09T03:35:29.135296",
+      "updated_at": "2026-12-09T03:35:29.135296"
+    },
+    {
+      "id": "b0938a478b034473a9411bd101e4c6df",
+      "name": "Blush Silk Blouse",
+      "category_slug": "tops",
+      "category_name": "Tops",
+      "category_icon": "👕",
+      "image_url": "/api/v1/media/seed/garments/blush-silk-blouse.png?exp=1796873729&sig=wsfyqKBF2WkzFNl4Ww-PFz8M23aCNr4C4t430gz_DOU",
+      "color_name": "soft pink",
+      "color_hex": "#FFDDE5",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "style_tags": [
+        "elegant",
+        "romantic"
+      ],
+      "formality": 3,
+      "source_type": "real",
+      "is_owned": true,
+      "brand": "Atelier Lune",
+      "price": null,
+      "currency": "USD",
+      "product_url": null,
+      "notes": "Demo wardrobe item. Replace with your own photos any time.",
+      "catalog_item_id": null,
+      "is_archived": false,
+      "created_at": "2026-12-09T03:35:29.135296",
+      "updated_at": "2026-12-09T03:35:29.135296"
+    },
+    {
+      "id": "24f033d3a9414ed7b3bac8e2ab2229b5",
+      "name": "Ivory Oxford Shirt",
+      "category_slug": "tops",
+      "category_name": "Tops",
+      "category_icon": "👕",
+      "image_url": "/api/v1/media/seed/garments/ivory-oxford-shirt.png?exp=1796873729&sig=QIBRtsqh1_rRQZdvNWrNgTWO-Y3Invs1hEoHxPGASeg",
+      "color_name": "white",
+      "color_hex": "#FFFFFF",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "style_tags": [
+        "classic",
+        "minimal"
+      ],
+      "formality": 4,
+      "source_type": "real",
+      "is_owned": true,
+      "brand": "Studio Sora",
+      "price": null,
+      "currency": "USD",
+      "product_url": null,
+      "notes": "Demo wardrobe item. Replace with your own photos any time.",
+      "catalog_item_id": null,
+      "is_archived": false,
+      "created_at": "2026-12-09T03:35:29.135296",
+      "updated_at": "2026-12-09T03:35:29.135296"
+    },
+    {
+      "id": "da4b28e466874ab2935cb5627eaadf25",
+      "name": "Sage Linen Shirt",
+      "category_slug": "tops",
+      "category_name": "Tops",
+      "category_icon": "👕",
+      "image_url": "/api/v1/media/seed/garments/sage-linen-shirt.png?exp=1796873729&sig=Gw8YDOVQ8ozxPrdfSrWjC6EUj7rvcqNzJUGdnwr_8-c",
+      "color_name": "sage",
+      "color_hex": "#B9CDBA",
+      "pattern": "solid",
+      "seasons": [
+        "summer"
+      ],
+      "style_tags": [
+        "minimal",
+        "casual"
+      ],
+      "formality": 2,
+      "source_type": "real",
+      "is_owned": true,
+      "brand": "Linen Loft",
+      "price": null,
+      "currency": "USD",
+      "product_url": null,
+      "notes": "Demo wardrobe item. Replace with your own photos any time.",
+      "catalog_item_id": null,
+      "is_archived": false,
+      "created_at": "2026-12-09T03:35:29.135296",
+      "updated_at": "2026-12-09T03:35:29.135296"
+    },
+    {
+      "id": "074007a1fc7943fb9ec3b0e1226f0277",
+      "name": "Cream Wide-Leg Trousers",
+      "category_slug": "bottoms",
+      "category_name": "Bottoms",
+      "category_icon": "👖",
+      "image_url": "/api/v1/media/seed/garments/cream-wide-leg-trousers.png?exp=1796873729&sig=uc6e8C1oaIJ3WKAihNHacSCK0Fu4h8fiHmkta5XlQEE",
+      "color_name": "cream",
+      "color_hex": "#FFF7F2",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "style_tags": [
+        "minimal",
+        "elegant"
+      ],
+      "formality": 3,
+      "source_type": "real",
+      "is_owned": true,
+      "brand": "Atelier Lune",
+      "price": null,
+      "currency": "USD",
+      "product_url": null,
+      "notes": "Demo wardrobe item. Replace with your own photos any time.",
+      "catalog_item_id": null,
+      "is_archived": false,
+      "created_at": "2026-12-09T03:35:29.135296",
+      "updated_at": "2026-12-09T03:35:29.135296"
+    },
+    {
+      "id": "79ef6de40aab46f883c25c2488a26f2d",
+      "name": "Denim Mom Jeans",
+      "category_slug": "bottoms",
+      "category_name": "Bottoms",
+      "category_icon": "👖",
+      "image_url": "/api/v1/media/seed/garments/denim-mom-jeans.png?exp=1796873729&sig=6jYuH-5nkbM1nivXljfg8krtrLK-xMINQqRYm2gBXTk",
+      "color_name": "denim blue",
+      "color_hex": "#7C9BC4",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "style_tags": [
+        "casual",
+        "street"
+      ],
+      "formality": 1,
+      "source_type": "real",
+      "is_owned": true,
+      "brand": "Studio Sora",
+      "price": null,
+      "currency": "USD",
+      "product_url": null,
+      "notes": "Demo wardrobe item. Replace with your own photos any time.",
+      "catalog_item_id": null,
+      "is_archived": false,
+      "created_at": "2026-12-09T03:35:29.135296",
+      "updated_at": "2026-12-09T03:35:29.135296"
+    },
+    {
+      "id": "f8be0d98701b47d6b4b228aacea611b9",
+      "name": "Charcoal Tailored Pants",
+      "category_slug": "bottoms",
+      "category_name": "Bottoms",
+      "category_icon": "👖",
+      "image_url": "/api/v1/media/seed/garments/charcoal-tailored-pants.png?exp=1796873729&sig=ePh8Apd9GYT-uWmN2bbGuS5GroPeqWpfprDwq8IJU0w",
+      "color_name": "charcoal",
+      "color_hex": "#393542",
+      "pattern": "solid",
+      "seasons": [
+        "autumn",
+        "winter"
+      ],
+      "style_tags": [
+        "classic"
+      ],
+      "formality": 4,
+      "source_type": "real",
+      "is_owned": true,
+      "brand": "Mellow Muse",
+      "price": null,
+      "currency": "USD",
+      "product_url": null,
+      "notes": "Demo wardrobe item. Replace with your own photos any time.",
+      "catalog_item_id": null,
+      "is_archived": false,
+      "created_at": "2026-12-09T03:35:29.135296",
+      "updated_at": "2026-12-09T03:35:29.135296"
+    },
+    {
+      "id": "59397c8716984c3e81d8ecae2d4c7ba2",
+      "name": "Peach Pleated Midi Skirt",
+      "category_slug": "bottoms",
+      "category_name": "Bottoms",
+      "category_icon": "👖",
+      "image_url": "/api/v1/media/seed/garments/peach-pleated-skirt.png?exp=1796873729&sig=mYWESR_-EqXbA9yGj4cDfAL-jTc91b2VwEMROKJcUaQ",
+      "color_name": "peach",
+      "color_hex": "#FFE9C9",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "style_tags": [
+        "romantic",
+        "elegant"
+      ],
+      "formality": 3,
+      "source_type": "real",
+      "is_owned": true,
+      "brand": "Petal & Pine",
+      "price": null,
+      "currency": "USD",
+      "product_url": null,
+      "notes": "Demo wardrobe item. Replace with your own photos any time.",
+      "catalog_item_id": null,
+      "is_archived": false,
+      "created_at": "2026-12-09T03:35:29.135296",
+      "updated_at": "2026-12-09T03:35:29.135296"
+    },
+    {
+      "id": "784b0a71e9054822a17f099427d7a72f",
+      "name": "Blush Wrap Dress",
+      "category_slug": "dresses",
+      "category_name": "Dresses",
+      "category_icon": "👗",
+      "image_url": "/api/v1/media/seed/garments/blush-wrap-dress.png?exp=1796873729&sig=T5Hzh_1fkeOWVNw6Id-6NKVUSipp9COvWSGPw0viKpg",
+      "color_name": "soft pink",
+      "color_hex": "#FFDDE5",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "style_tags": [
+        "romantic",
+        "elegant"
+      ],
+      "formality": 3,
+      "source_type": "real",
+      "is_owned": true,
+      "brand": "Atelier Lune",
+      "price": null,
+      "currency": "USD",
+      "product_url": null,
+      "notes": "Demo wardrobe item. Replace with your own photos any time.",
+      "catalog_item_id": null,
+      "is_archived": false,
+      "created_at": "2026-12-09T03:35:29.135296",
+      "updated_at": "2026-12-09T03:35:29.135296"
+    },
+    {
+      "id": "6159c76519824bb78201b924f6172992",
+      "name": "Lavender Slip Dress",
+      "category_slug": "dresses",
+      "category_name": "Dresses",
+      "category_icon": "👗",
+      "image_url": "/api/v1/media/seed/garments/lavender-slip-dress.png?exp=1796873729&sig=Whg_pHHDQuIC-avKwMr5Cj85HxvIntiU--PSGXkMLRk",
+      "color_name": "lavender",
+      "color_hex": "#E8DFFF",
+      "pattern": "solid",
+      "seasons": [
+        "summer"
+      ],
+      "style_tags": [
+        "elegant",
+        "minimal"
+      ],
+      "formality": 4,
+      "source_type": "real",
+      "is_owned": true,
+      "brand": "Studio Sora",
+      "price": null,
+      "currency": "USD",
+      "product_url": null,
+      "notes": "Demo wardrobe item. Replace with your own photos any time.",
+      "catalog_item_id": null,
+      "is_archived": false,
+      "created_at": "2026-12-09T03:35:29.135296",
+      "updated_at": "2026-12-09T03:35:29.135296"
+    }
+  ],
+  "total": 26,
+  "limit": 10,
+  "offset": 0,
+  "summary": {
+    "total": 26,
+    "owned": 23,
+    "catalog": 3,
+    "by_category": {
+      "accessories": 3,
+      "bags": 2,
+      "bottoms": 4,
+      "dresses": 4,
+      "outerwear": 4,
+      "shoes": 4,
+      "tops": 5
+    }
+  }
+}

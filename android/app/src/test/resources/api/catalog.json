@@ -1,0 +1,167 @@
+{
+  "items": [
+    {
+      "id": "b236c255f1f34ce1b5ee50306b0de593",
+      "external_id": "blush-silk-blouse",
+      "brand": "Atelier Lune",
+      "title": "Blush Silk Blouse",
+      "description": "Fluid silk-touch fabric with covered buttons.",
+      "category_slug": "tops",
+      "category_name": "Tops",
+      "image_url": "/api/v1/media/seed/catalog/blush-silk-blouse.png?exp=1796873729&sig=0K3qGOFqVjdOFBTPTNAch6J1SSW4lYRbmvG3mbBVwOc",
+      "color_name": "soft pink",
+      "color_hex": "#FFDDE5",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "style_tags": [
+        "elegant",
+        "romantic"
+      ],
+      "formality": 3,
+      "price": 89.0,
+      "currency": "USD",
+      "product_url": "https://example.com/catalog/blush-silk-blouse",
+      "availability": true
+    },
+    {
+      "id": "56a6a05d8aaf46d6b6b0a94542eb4bd3",
+      "external_id": "blush-wrap-dress",
+      "brand": "Atelier Lune",
+      "title": "Blush Wrap Dress",
+      "description": "A floaty wrap silhouette with a tie waist.",
+      "category_slug": "dresses",
+      "category_name": "Dresses",
+      "image_url": "/api/v1/media/seed/catalog/blush-wrap-dress.png?exp=1796873729&sig=lDxWWYA5dF_Vb66nsUw4cAGzSW35Vms-jTbLQ7C22Oc",
+      "color_name": "soft pink",
+      "color_hex": "#FFDDE5",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "style_tags": [
+        "romantic",
+        "elegant"
+      ],
+      "formality": 3,
+      "price": 128.0,
+      "currency": "USD",
+      "product_url": "https://example.com/catalog/blush-wrap-dress",
+      "availability": true
+    },
+    {
+      "id": "4dc1e55f7da34133aeddde2131a6ac45",
+      "external_id": "cream-wide-leg-trousers",
+      "brand": "Atelier Lune",
+      "title": "Cream Wide-Leg Trousers",
+      "description": "High-rise tailored trousers with a fluid drape.",
+      "category_slug": "bottoms",
+      "category_name": "Bottoms",
+      "image_url": "/api/v1/media/seed/catalog/cream-wide-leg-trousers.png?exp=1796873729&sig=6sD78uYrf_Mv3AozKZb30Ic98TWZkLQYHaLnfLuE8NE",
+      "color_name": "cream",
+      "color_hex": "#FFF7F2",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "style_tags": [
+        "minimal",
+        "elegant"
+      ],
+      "formality": 3,
+      "price": 96.0,
+      "currency": "USD",
+      "product_url": "https://example.com/catalog/cream-wide-leg-trousers",
+      "availability": true
+    },
+    {
+      "id": "356d0dec987e4316aa47a23fe6494154",
+      "external_id": "gold-hoop-earrings",
+      "brand": "Atelier Lune",
+      "title": "Gold Hoop Earrings",
+      "description": "Everyday hoops with a brushed finish.",
+      "category_slug": "accessories",
+      "category_name": "Accessories",
+      "image_url": "/api/v1/media/seed/catalog/gold-hoop-earrings.png?exp=1796873729&sig=GpA_2t2pUq8GfP7Rf9K59Td46G__CXjHKxbpeHn9Pcc",
+      "color_name": "gold",
+      "color_hex": "#E7C27D",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "style_tags": [
+        "elegant",
+        "minimal"
+      ],
+      "formality": 3,
+      "price": 38.0,
+      "currency": "USD",
+      "product_url": "https://example.com/catalog/gold-hoop-earrings",
+      "availability": true
+    },
+    {
+      "id": "f2786205d9e04350be47f2af0a763e2d",
+      "external_id": "noir-column-dress",
+      "brand": "Atelier Lune",
+      "title": "Noir Column Dress",
+      "description": "A floor-skimming column for evening plans.",
+      "category_slug": "dresses",
+      "category_name": "Dresses",
+      "image_url": "/api/v1/media/seed/catalog/noir-column-dress.png?exp=1796873729&sig=F7msXuNJRMRk5k8fmRMqJFFpHd6Vch-2yRLHWDRnDIY",
+      "color_name": "black",
+      "color_hex": "#1F1E24",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "style_tags": [
+        "elegant"
+      ],
+      "formality": 5,
+      "price": 189.0,
+      "currency": "USD",
+      "product_url": "https://example.com/catalog/noir-column-dress",
+      "availability": true
+    },
+    {
+      "id": "38fa3cd2caa0447d926b8b54d222d031",
+      "external_id": "nude-ballet-flats",
+      "brand": "Atelier Lune",
+      "title": "Nude Ballet Flats",
+      "description": "Soft square-toe flats with a padded insole.",
+      "category_slug": "shoes",
+      "category_name": "Shoes",
+      "image_url": "/api/v1/media/seed/catalog/nude-ballet-flats.png?exp=1796873729&sig=a5j8ZigdHdMR3y0eK1DzjtFPdGGhHSS9z6mfoFeNk1o",
+      "color_name": "beige",
+      "color_hex": "#E8DCCB",
+      "pattern": "solid",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+      ],
+      "style_tags": [
+        "minimal",
+        "romantic"
+      ],
+      "formality": 2,
+      "price": 72.0,
+      "currency": "USD",
+      "product_url": "https://example.com/catalog/nude-ballet-flats",
+      "availability": true
+    }
+  ],
+  "total": 28,
+  "query": ""
+}

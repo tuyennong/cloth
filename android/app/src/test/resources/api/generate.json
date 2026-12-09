@@ -1,0 +1,787 @@
+{
+  "recommendations": [
+    {
+      "id": "8e72880ec4294ba48150718cedfbee80",
+      "rank": 1,
+      "score": 0.9437,
+      "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the black noir column dress reads minimal and formality 4/5. It rates strongest on weather suitability (100%). the black black block heels keeps it grounded; the soft pink mini pink shoulder bag finishes the look; the palette leans on black with black.",
+      "reasons": [
+        {
+          "factor": "weather",
+          "label": "Weather suitability",
+          "score": 1.0,
+          "weight": 0.3,
+          "detail": "The weight of the pieces matches today's temperatures."
+        },
+        {
+          "factor": "style",
+          "label": "Style preference",
+          "score": 0.904,
+          "weight": 0.25,
+          "detail": "Matches a minimal direction and keeps the palette harmonious."
+        },
+        {
+          "factor": "occasion",
+          "label": "Occasion suitability",
+          "score": 0.97,
+          "weight": 0.2,
+          "detail": "Formality sits inside the Work range."
+        },
+        {
+          "factor": "personal",
+          "label": "Personal fit & colours",
+          "score": 0.825,
+          "weight": 0.15,
+          "detail": "Built around your saved colours, preferred fit and comfort settings."
+        },
+        {
+          "factor": "diversity",
+          "label": "Outfit diversity",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "Different enough from the other suggestions to feel like a real alternative."
+        }
+      ],
+      "outfit": {
+        "id": "a93195c835274875b9c3a9c0d43a385b",
+        "name": "Work · Black Minimal",
+        "occasion": "work",
+        "style": "minimal",
+        "formality_target": 4,
+        "score": 0.9437,
+        "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the black noir column dress reads minimal and formality 4/5. It rates strongest on weather suitability (100%). the black black block heels keeps it grounded; the soft pink mini pink shoulder bag finishes the look; the palette leans on black with black.",
+        "weather": {
+          "location_name": "Ho Chi Minh City",
+          "temperature_c": 22.8,
+          "feels_like_c": 24.0,
+          "condition": "cloudy",
+          "precipitation_chance": 20,
+          "is_day": false,
+          "season": "winter",
+          "summary": "Mild and comfortable with a cloudy sky, around 23°C.",
+          "source": "mock",
+          "planned_time": null
+        },
+        "items": [
+          {
+            "slot": "dress",
+            "position": 0,
+            "item": {
+              "id": "0bcd9c3bae204db99af71edea32756fd",
+              "name": "Noir Column Dress",
+              "category_slug": "dresses",
+              "category_name": "Dresses",
+              "image_url": "/api/v1/media/seed/catalog/noir-column-dress.png?exp=1796873729&sig=F7msXuNJRMRk5k8fmRMqJFFpHd6Vch-2yRLHWDRnDIY",
+              "color_name": "black",
+              "color_hex": "#1F1E24",
+              "formality": 5,
+              "style_tags": [
+                "elegant"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Atelier Lune",
+              "price": 189.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "shoes",
+            "position": 1,
+            "item": {
+              "id": "46d3bca1ebfc4588b711f2a9a1bda9bb",
+              "name": "Black Block Heels",
+              "category_slug": "shoes",
+              "category_name": "Shoes",
+              "image_url": "/api/v1/media/seed/catalog/black-block-heels.png?exp=1796873729&sig=3Wi3-csGbsGamMgq3Qd-CM2RkP-24As7Wwy3yL4OGXU",
+              "color_name": "black",
+              "color_hex": "#1F1E24",
+              "formality": 4,
+              "style_tags": [
+                "elegant"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Studio Sora",
+              "price": 96.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "bag",
+            "position": 2,
+            "item": {
+              "id": "73922c5ae8644aed8158f1d64a3d0b4b",
+              "name": "Mini Pink Shoulder Bag",
+              "category_slug": "bags",
+              "category_name": "Bags",
+              "image_url": "/api/v1/media/seed/catalog/mini-pink-shoulder-bag.png?exp=1796873729&sig=hDEup8ADGRof0V-n5HITr3z9OsUzYUubFxkwNLvK2Vo",
+              "color_name": "soft pink",
+              "color_hex": "#FFDDE5",
+              "formality": 3,
+              "style_tags": [
+                "romantic",
+                "elegant"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Petal & Pine",
+              "price": 74.0,
+              "currency": "USD"
+            }
+          }
+        ],
+        "preview_image_url": "/api/v1/media/outfits/da59ce5d87f54a75adf1c2a2b80fc0e3/6eb28d64b2404e609413b931a2af7c81.jpg?exp=1796873729&sig=y95eEB3EVkA7clCz05aSnVWH18XssmHA6FmFzcAy01k",
+        "is_saved": false,
+        "source": "stylist",
+        "created_at": "2026-12-09T03:35:29.248632"
+      }
+    },
+    {
+      "id": "56149f0ea719487e98969054fe3a2939",
+      "rank": 2,
+      "score": 0.9324,
+      "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the soft pink blush silk blouse, the cream cream wide-leg trousers reads minimal and formality 4/5. It rates strongest on how different it is from your other options (100%). the black black block heels keeps it grounded; the cream cream canvas tote finishes the look; the palette leans on soft pink with cream.",
+      "reasons": [
+        {
+          "factor": "weather",
+          "label": "Weather suitability",
+          "score": 0.912,
+          "weight": 0.3,
+          "detail": "The weight of the pieces matches today's temperatures."
+        },
+        {
+          "factor": "style",
+          "label": "Style preference",
+          "score": 0.948,
+          "weight": 0.25,
+          "detail": "Matches a minimal direction and keeps the palette harmonious."
+        },
+        {
+          "factor": "occasion",
+          "label": "Occasion suitability",
+          "score": 0.964,
+          "weight": 0.2,
+          "detail": "Formality sits inside the Work range."
+        },
+        {
+          "factor": "personal",
+          "label": "Personal fit & colours",
+          "score": 0.861,
+          "weight": 0.15,
+          "detail": "Built around your saved colours, preferred fit and comfort settings."
+        },
+        {
+          "factor": "diversity",
+          "label": "Outfit diversity",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "Different enough from the other suggestions to feel like a real alternative."
+        }
+      ],
+      "outfit": {
+        "id": "576b24e9502d4efeb1297f119ac158f2",
+        "name": "Work · Soft Pink Minimal",
+        "occasion": "work",
+        "style": "minimal",
+        "formality_target": 4,
+        "score": 0.9324,
+        "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the soft pink blush silk blouse, the cream cream wide-leg trousers reads minimal and formality 4/5. It rates strongest on how different it is from your other options (100%). the black black block heels keeps it grounded; the cream cream canvas tote finishes the look; the palette leans on soft pink with cream.",
+        "weather": {
+          "location_name": "Ho Chi Minh City",
+          "temperature_c": 22.8,
+          "feels_like_c": 24.0,
+          "condition": "cloudy",
+          "precipitation_chance": 20,
+          "is_day": false,
+          "season": "winter",
+          "summary": "Mild and comfortable with a cloudy sky, around 23°C.",
+          "source": "mock",
+          "planned_time": null
+        },
+        "items": [
+          {
+            "slot": "top",
+            "position": 0,
+            "item": {
+              "id": "b236c255f1f34ce1b5ee50306b0de593",
+              "name": "Blush Silk Blouse",
+              "category_slug": "tops",
+              "category_name": "Tops",
+              "image_url": "/api/v1/media/seed/catalog/blush-silk-blouse.png?exp=1796873729&sig=0K3qGOFqVjdOFBTPTNAch6J1SSW4lYRbmvG3mbBVwOc",
+              "color_name": "soft pink",
+              "color_hex": "#FFDDE5",
+              "formality": 3,
+              "style_tags": [
+                "elegant",
+                "romantic"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Atelier Lune",
+              "price": 89.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "bottom",
+            "position": 1,
+            "item": {
+              "id": "074007a1fc7943fb9ec3b0e1226f0277",
+              "name": "Cream Wide-Leg Trousers",
+              "category_slug": "bottoms",
+              "category_name": "Bottoms",
+              "image_url": "/api/v1/media/seed/garments/cream-wide-leg-trousers.png?exp=1796873729&sig=uc6e8C1oaIJ3WKAihNHacSCK0Fu4h8fiHmkta5XlQEE",
+              "color_name": "cream",
+              "color_hex": "#FFF7F2",
+              "formality": 3,
+              "style_tags": [
+                "minimal",
+                "elegant"
+              ],
+              "source_type": "real",
+              "is_owned": true,
+              "brand": "Atelier Lune",
+              "price": null,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "shoes",
+            "position": 2,
+            "item": {
+              "id": "fe69a2e7b7264d7792f8f99802f08e0d",
+              "name": "Black Block Heels",
+              "category_slug": "shoes",
+              "category_name": "Shoes",
+              "image_url": "/api/v1/media/seed/garments/black-block-heels.png?exp=1796873729&sig=dO6jxHmsRs6dgyz88hpQQci9hfhhXzYTco5REaAEjc8",
+              "color_name": "black",
+              "color_hex": "#1F1E24",
+              "formality": 4,
+              "style_tags": [
+                "elegant"
+              ],
+              "source_type": "real",
+              "is_owned": true,
+              "brand": "Studio Sora",
+              "price": null,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "bag",
+            "position": 3,
+            "item": {
+              "id": "6b61377d598d4957a0df63ae8a610635",
+              "name": "Cream Canvas Tote",
+              "category_slug": "bags",
+              "category_name": "Bags",
+              "image_url": "/api/v1/media/seed/catalog/cream-tote-bag.png?exp=1796873729&sig=wZ0CgfM8naAztS8kThFAUVygQqgbtbvMyLyRNW4mEq4",
+              "color_name": "cream",
+              "color_hex": "#FFF7F2",
+              "formality": 2,
+              "style_tags": [
+                "minimal",
+                "casual"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Mint Condition",
+              "price": 66.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "accessory",
+            "position": 4,
+            "item": {
+              "id": "01e10ae3be464952a7ba1b504510318b",
+              "name": "Gold Hoop Earrings",
+              "category_slug": "accessories",
+              "category_name": "Accessories",
+              "image_url": "/api/v1/media/seed/garments/gold-hoop-earrings.png?exp=1796873729&sig=JD4OIMoKBFrzHbBJfg0FSpljgub1YrIxJhmeUbR5FMc",
+              "color_name": "gold",
+              "color_hex": "#E7C27D",
+              "formality": 3,
+              "style_tags": [
+                "elegant",
+                "minimal"
+              ],
+              "source_type": "real",
+              "is_owned": true,
+              "brand": "Atelier Lune",
+              "price": null,
+              "currency": "USD"
+            }
+          }
+        ],
+        "preview_image_url": "/api/v1/media/outfits/da59ce5d87f54a75adf1c2a2b80fc0e3/d41e6722323c440193582c135fe04ccc.jpg?exp=1796873729&sig=w4yeIM_CjMQ537sPbCiugi1arrFifi0YsYRTP16bKbg",
+        "is_saved": false,
+        "source": "stylist",
+        "created_at": "2026-12-09T03:35:29.375201"
+      }
+    },
+    {
+      "id": "094d5e6cab50400885110a3d21d871d3",
+      "rank": 3,
+      "score": 0.9198,
+      "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the white ivory oxford shirt, the peach peach pleated midi skirt reads minimal and formality 4/5. It rates strongest on the occasion (100%). the black black block heels keeps it grounded; the soft pink mini pink shoulder bag finishes the look; the palette leans on white with peach.",
+      "reasons": [
+        {
+          "factor": "weather",
+          "label": "Weather suitability",
+          "score": 0.945,
+          "weight": 0.3,
+          "detail": "The weight of the pieces matches today's temperatures."
+        },
+        {
+          "factor": "style",
+          "label": "Style preference",
+          "score": 0.914,
+          "weight": 0.25,
+          "detail": "Matches a minimal direction and keeps the palette harmonious."
+        },
+        {
+          "factor": "occasion",
+          "label": "Occasion suitability",
+          "score": 1.0,
+          "weight": 0.2,
+          "detail": "Formality sits inside the Work range."
+        },
+        {
+          "factor": "personal",
+          "label": "Personal fit & colours",
+          "score": 0.797,
+          "weight": 0.15,
+          "detail": "Built around your saved colours, preferred fit and comfort settings."
+        },
+        {
+          "factor": "diversity",
+          "label": "Outfit diversity",
+          "score": 0.883,
+          "weight": 0.1,
+          "detail": "Different enough from the other suggestions to feel like a real alternative."
+        }
+      ],
+      "outfit": {
+        "id": "f89458d7695d431ab0faafb9a664f986",
+        "name": "Work · White Minimal",
+        "occasion": "work",
+        "style": "minimal",
+        "formality_target": 4,
+        "score": 0.9198,
+        "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the white ivory oxford shirt, the peach peach pleated midi skirt reads minimal and formality 4/5. It rates strongest on the occasion (100%). the black black block heels keeps it grounded; the soft pink mini pink shoulder bag finishes the look; the palette leans on white with peach.",
+        "weather": {
+          "location_name": "Ho Chi Minh City",
+          "temperature_c": 22.8,
+          "feels_like_c": 24.0,
+          "condition": "cloudy",
+          "precipitation_chance": 20,
+          "is_day": false,
+          "season": "winter",
+          "summary": "Mild and comfortable with a cloudy sky, around 23°C.",
+          "source": "mock",
+          "planned_time": null
+        },
+        "items": [
+          {
+            "slot": "top",
+            "position": 0,
+            "item": {
+              "id": "6211bcad5ce5489fb0b452197d4b45ae",
+              "name": "Ivory Oxford Shirt",
+              "category_slug": "tops",
+              "category_name": "Tops",
+              "image_url": "/api/v1/media/seed/catalog/ivory-oxford-shirt.png?exp=1796873729&sig=pv-BkHnOEzKn8MmaTKOyHkLWxPNg9YA_KMF4UDIGrNY",
+              "color_name": "white",
+              "color_hex": "#FFFFFF",
+              "formality": 4,
+              "style_tags": [
+                "classic",
+                "minimal"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Studio Sora",
+              "price": 74.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "bottom",
+            "position": 1,
+            "item": {
+              "id": "025e7fb1da2a423e92e7452caf6e9073",
+              "name": "Peach Pleated Midi Skirt",
+              "category_slug": "bottoms",
+              "category_name": "Bottoms",
+              "image_url": "/api/v1/media/seed/catalog/peach-pleated-skirt.png?exp=1796873729&sig=QMo_aB6OOlxQp5zR1MNHsj47lrZ1YJNTYrMbjBg1cI4",
+              "color_name": "peach",
+              "color_hex": "#FFE9C9",
+              "formality": 3,
+              "style_tags": [
+                "romantic",
+                "elegant"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Petal & Pine",
+              "price": 64.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "shoes",
+            "position": 2,
+            "item": {
+              "id": "46d3bca1ebfc4588b711f2a9a1bda9bb",
+              "name": "Black Block Heels",
+              "category_slug": "shoes",
+              "category_name": "Shoes",
+              "image_url": "/api/v1/media/seed/catalog/black-block-heels.png?exp=1796873729&sig=3Wi3-csGbsGamMgq3Qd-CM2RkP-24As7Wwy3yL4OGXU",
+              "color_name": "black",
+              "color_hex": "#1F1E24",
+              "formality": 4,
+              "style_tags": [
+                "elegant"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Studio Sora",
+              "price": 96.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "bag",
+            "position": 3,
+            "item": {
+              "id": "9b021f991e774290ab4cb047dc3e6b88",
+              "name": "Mini Pink Shoulder Bag",
+              "category_slug": "bags",
+              "category_name": "Bags",
+              "image_url": "/api/v1/media/seed/garments/mini-pink-shoulder-bag.png?exp=1796873729&sig=5crEGL7ZhdpJHV3yfV158vdFRDyG5Tst122SKwlMizo",
+              "color_name": "soft pink",
+              "color_hex": "#FFDDE5",
+              "formality": 3,
+              "style_tags": [
+                "romantic",
+                "elegant"
+              ],
+              "source_type": "real",
+              "is_owned": true,
+              "brand": "Petal & Pine",
+              "price": null,
+              "currency": "USD"
+            }
+          }
+        ],
+        "preview_image_url": "/api/v1/media/outfits/da59ce5d87f54a75adf1c2a2b80fc0e3/9bc9aa573b1e4bfd8ee41d212e66ba15.jpg?exp=1796873729&sig=nzKIrll52UU4Mn_GA2IWQPj4tX_rMi6wOyWVtxTiq1U",
+        "is_saved": false,
+        "source": "stylist",
+        "created_at": "2026-12-09T03:35:29.542384"
+      }
+    },
+    {
+      "id": "f8b77654c8dd4c2d866dc044fd50c735",
+      "rank": 4,
+      "score": 0.9183,
+      "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the lavender lavender slip dress reads minimal and formality 4/5. It rates strongest on the occasion (97%). the black black block heels keeps it grounded; the cream cream canvas tote finishes the look; the palette leans on lavender with black.",
+      "reasons": [
+        {
+          "factor": "weather",
+          "label": "Weather suitability",
+          "score": 0.927,
+          "weight": 0.3,
+          "detail": "The weight of the pieces matches today's temperatures."
+        },
+        {
+          "factor": "style",
+          "label": "Style preference",
+          "score": 0.954,
+          "weight": 0.25,
+          "detail": "Matches a minimal direction and keeps the palette harmonious."
+        },
+        {
+          "factor": "occasion",
+          "label": "Occasion suitability",
+          "score": 0.97,
+          "weight": 0.2,
+          "detail": "Formality sits inside the Work range."
+        },
+        {
+          "factor": "personal",
+          "label": "Personal fit & colours",
+          "score": 0.812,
+          "weight": 0.15,
+          "detail": "Built around your saved colours, preferred fit and comfort settings."
+        },
+        {
+          "factor": "diversity",
+          "label": "Outfit diversity",
+          "score": 0.86,
+          "weight": 0.1,
+          "detail": "Different enough from the other suggestions to feel like a real alternative."
+        }
+      ],
+      "outfit": {
+        "id": "d479e05e6d1a409e8ef1e60e6662c179",
+        "name": "Work · Lavender Minimal",
+        "occasion": "work",
+        "style": "minimal",
+        "formality_target": 4,
+        "score": 0.9183,
+        "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the lavender lavender slip dress reads minimal and formality 4/5. It rates strongest on the occasion (97%). the black black block heels keeps it grounded; the cream cream canvas tote finishes the look; the palette leans on lavender with black.",
+        "weather": {
+          "location_name": "Ho Chi Minh City",
+          "temperature_c": 22.8,
+          "feels_like_c": 24.0,
+          "condition": "cloudy",
+          "precipitation_chance": 20,
+          "is_day": false,
+          "season": "winter",
+          "summary": "Mild and comfortable with a cloudy sky, around 23°C.",
+          "source": "mock",
+          "planned_time": null
+        },
+        "items": [
+          {
+            "slot": "dress",
+            "position": 0,
+            "item": {
+              "id": "16d9cca6c11942daaf682ece9e25c0d6",
+              "name": "Lavender Slip Dress",
+              "category_slug": "dresses",
+              "category_name": "Dresses",
+              "image_url": "/api/v1/media/seed/catalog/lavender-slip-dress.png?exp=1796873729&sig=CpNoydMt0_wZjtpFPgVN57IxJJvAgPZR0VSPwy7RE3I",
+              "color_name": "lavender",
+              "color_hex": "#E8DFFF",
+              "formality": 4,
+              "style_tags": [
+                "elegant",
+                "minimal"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Studio Sora",
+              "price": 142.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "shoes",
+            "position": 1,
+            "item": {
+              "id": "46d3bca1ebfc4588b711f2a9a1bda9bb",
+              "name": "Black Block Heels",
+              "category_slug": "shoes",
+              "category_name": "Shoes",
+              "image_url": "/api/v1/media/seed/catalog/black-block-heels.png?exp=1796873729&sig=3Wi3-csGbsGamMgq3Qd-CM2RkP-24As7Wwy3yL4OGXU",
+              "color_name": "black",
+              "color_hex": "#1F1E24",
+              "formality": 4,
+              "style_tags": [
+                "elegant"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Studio Sora",
+              "price": 96.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "bag",
+            "position": 2,
+            "item": {
+              "id": "6b61377d598d4957a0df63ae8a610635",
+              "name": "Cream Canvas Tote",
+              "category_slug": "bags",
+              "category_name": "Bags",
+              "image_url": "/api/v1/media/seed/catalog/cream-tote-bag.png?exp=1796873729&sig=wZ0CgfM8naAztS8kThFAUVygQqgbtbvMyLyRNW4mEq4",
+              "color_name": "cream",
+              "color_hex": "#FFF7F2",
+              "formality": 2,
+              "style_tags": [
+                "minimal",
+                "casual"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Mint Condition",
+              "price": 66.0,
+              "currency": "USD"
+            }
+          }
+        ],
+        "preview_image_url": "/api/v1/media/outfits/da59ce5d87f54a75adf1c2a2b80fc0e3/7b64eb877f504465a3538ad70619b9a6.jpg?exp=1796873729&sig=6njCZz8WYqs3c5dmvA-yHJpkHzdm_kxAH0HSgZDNB1U",
+        "is_saved": false,
+        "source": "stylist",
+        "created_at": "2026-12-09T03:35:29.700670"
+      }
+    },
+    {
+      "id": "2ede43b8efb04d838222a526d94ef9a6",
+      "rank": 5,
+      "score": 0.9151,
+      "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the lavender lilac knit sweater, the cream cream wide-leg trousers reads minimal and formality 4/5. It rates strongest on how different it is from your other options (100%). the terracotta tan ankle boots keeps it grounded; the palette leans on lavender with cream.",
+      "reasons": [
+        {
+          "factor": "weather",
+          "label": "Weather suitability",
+          "score": 0.927,
+          "weight": 0.3,
+          "detail": "The weight of the pieces matches today's temperatures."
+        },
+        {
+          "factor": "style",
+          "label": "Style preference",
+          "score": 0.929,
+          "weight": 0.25,
+          "detail": "Matches a minimal direction and keeps the palette harmonious."
+        },
+        {
+          "factor": "occasion",
+          "label": "Occasion suitability",
+          "score": 0.94,
+          "weight": 0.2,
+          "detail": "Formality sits inside the Work range."
+        },
+        {
+          "factor": "personal",
+          "label": "Personal fit & colours",
+          "score": 0.78,
+          "weight": 0.15,
+          "detail": "Built around your saved colours, preferred fit and comfort settings."
+        },
+        {
+          "factor": "diversity",
+          "label": "Outfit diversity",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "Different enough from the other suggestions to feel like a real alternative."
+        }
+      ],
+      "outfit": {
+        "id": "8ab82d4ebea6443797fb1a59bbe371d9",
+        "name": "Work · Lavender Minimal",
+        "occasion": "work",
+        "style": "minimal",
+        "formality_target": 4,
+        "score": 0.9151,
+        "explanation": "For work in around 23°C weather (mild and comfortable with a cloudy sky, around 23°c), the lavender lilac knit sweater, the cream cream wide-leg trousers reads minimal and formality 4/5. It rates strongest on how different it is from your other options (100%). the terracotta tan ankle boots keeps it grounded; the palette leans on lavender with cream.",
+        "weather": {
+          "location_name": "Ho Chi Minh City",
+          "temperature_c": 22.8,
+          "feels_like_c": 24.0,
+          "condition": "cloudy",
+          "precipitation_chance": 20,
+          "is_day": false,
+          "season": "winter",
+          "summary": "Mild and comfortable with a cloudy sky, around 23°C.",
+          "source": "mock",
+          "planned_time": null
+        },
+        "items": [
+          {
+            "slot": "top",
+            "position": 0,
+            "item": {
+              "id": "865b360587dc4beaa02b390091595a81",
+              "name": "Lilac Knit Sweater",
+              "category_slug": "tops",
+              "category_name": "Tops",
+              "image_url": "/api/v1/media/seed/catalog/lilac-knit-sweater.png?exp=1796873730&sig=9goDlRdMqAgxnTCEHlnbOFHUHqf7uvESmI78RxQev6I",
+              "color_name": "lavender",
+              "color_hex": "#E8DFFF",
+              "formality": 2,
+              "style_tags": [
+                "romantic",
+                "minimal"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Petal & Pine",
+              "price": 68.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "bottom",
+            "position": 1,
+            "item": {
+              "id": "4dc1e55f7da34133aeddde2131a6ac45",
+              "name": "Cream Wide-Leg Trousers",
+              "category_slug": "bottoms",
+              "category_name": "Bottoms",
+              "image_url": "/api/v1/media/seed/catalog/cream-wide-leg-trousers.png?exp=1796873730&sig=ZLPRfLmxpvjOVO3ArVgaNvmIXUlvR-tHx5D44KakibY",
+              "color_name": "cream",
+              "color_hex": "#FFF7F2",
+              "formality": 3,
+              "style_tags": [
+                "minimal",
+                "elegant"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Atelier Lune",
+              "price": 96.0,
+              "currency": "USD"
+            }
+          },
+          {
+            "slot": "shoes",
+            "position": 2,
+            "item": {
+              "id": "d4ec4aba2cd84d688b74422c32ba61e6",
+              "name": "Tan Ankle Boots",
+              "category_slug": "shoes",
+              "category_name": "Shoes",
+              "image_url": "/api/v1/media/seed/catalog/tan-ankle-boots.png?exp=1796873730&sig=I4gkjy_yOM08KLikaAbHUoa4V5FJ0xDg6FPL9KE4fNs",
+              "color_name": "terracotta",
+              "color_hex": "#C97A5D",
+              "formality": 3,
+              "style_tags": [
+                "classic"
+              ],
+              "source_type": "catalog",
+              "is_owned": false,
+              "brand": "Linen Loft",
+              "price": 118.0,
+              "currency": "USD"
+            }
+          }
+        ],
+        "preview_image_url": "/api/v1/media/outfits/da59ce5d87f54a75adf1c2a2b80fc0e3/f0f8fe61f9e843baacda132358da9a1e.jpg?exp=1796873730&sig=UuAC0YxwoTIC1diwHy-lvMNY_h1nclzYDyRwTUe4giw",
+        "is_saved": false,
+        "source": "stylist",
+        "created_at": "2026-12-09T03:35:29.889575"
+      }
+    }
+  ],
+  "context": {
+    "occasion": "work",
+    "style": "minimal",
+    "formality_target": 4,
+    "include_catalog": true,
+    "planned_time": null,
+    "weather": {
+      "location_name": "Ho Chi Minh City",
+      "temperature_c": 22.8,
+      "feels_like_c": 24.0,
+      "condition": "cloudy",
+      "precipitation_chance": 20,
+      "is_day": false,
+      "season": "winter",
+      "summary": "Mild and comfortable with a cloudy sky, around 23°C.",
+      "source": "mock",
+      "planned_time": null
+    },
+    "wardrobe_items_considered": 26,
+    "catalog_items_considered": 25,
+    "diversity_rule": "Greedy selection with similarity cap (Jaccard ≤ 0.80) and a 10% novelty weight."
+  },
+  "generated_at": "2026-12-09T03:35:29.247632",
+  "disclaimer": "AI Stylist suggestions and virtual try-on previews are visual simulations. They are not a guarantee of fit, size, fabric behaviour or exact appearance.",
+  "notice": null
+}
