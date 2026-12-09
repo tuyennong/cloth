@@ -164,6 +164,11 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
 
     fun back() = _state.update { it.copy(step = (it.step - 1).coerceAtLeast(0)) }
 
+    /** Clears the wizard so a later sign-out starts onboarding from a blank first step. */
+    fun reset() = _state.update { current ->
+        OnboardingState(meta = current.meta, serverUrl = current.serverUrl)
+    }
+
     fun finish(onFinished: () -> Unit) {
         if (_state.value.saving) return
         _state.update { it.copy(saving = true, error = null) }
@@ -191,7 +196,7 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
             // The guest now exists. Optional enrichment must not strand the user
             // halfway through onboarding if one call fails.
             applyOptionalSetup(draft)
-            _state.update { it.copy(saving = false) }
+            reset()
             onFinished()
         }
     }
@@ -210,7 +215,7 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
                 }
                 return@launch
             }
-            _state.update { it.copy(saving = false) }
+            reset()
             onFinished()
         }
     }

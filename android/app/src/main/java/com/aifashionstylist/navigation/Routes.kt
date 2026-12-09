@@ -9,8 +9,10 @@ object Routes {
     const val TryOn = "tryon?outfitId={outfitId}&outfitName={outfitName}"
     const val Profile = "profile"
     const val Catalog = "catalog"
-    const val Collections = "collections"
+    const val Collections = "collections?tab={tab}"
     const val OutfitDetail = "outfit/{outfitId}"
+
+    fun collections(tab: Int = 0): String = "collections?tab=$tab"
 
     val mainTabs = setOf(Home, Wardrobe, Stylist, TryOn, Profile)
 

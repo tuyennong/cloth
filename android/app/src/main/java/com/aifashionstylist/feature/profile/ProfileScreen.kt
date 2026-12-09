@@ -100,7 +100,7 @@ import kotlin.math.roundToInt
 @Composable
 fun ProfileScreen(
     onSignOut: () -> Unit,
-    onOpenCollections: () -> Unit,
+    onOpenCollections: (Int) -> Unit,
 ) {
     val container = LocalAppContainer.current
     val viewModel: ProfileViewModel = viewModel(
@@ -118,7 +118,7 @@ fun ProfileScreen(
         pendingAvatar = uri
     }
 
-    LaunchedEffect(Unit) { viewModel.load() }
+    LaunchedEffect(Unit) { viewModel.refresh() }
     LaunchedEffect(showProfileEditor) {
         if (showProfileEditor) pendingAvatar = null
     }
@@ -183,21 +183,21 @@ fun ProfileScreen(
                         value = state.counts["outfits"] ?: 0,
                         label = "Saved looks",
                         modifier = Modifier.weight(1f),
-                        onClick = onOpenCollections,
+                        onClick = { onOpenCollections(0) },
                     )
                     ProfileStat(
                         emoji = "🪞",
                         value = state.counts["tryon_results"] ?: 0,
                         label = "Try-ons",
                         modifier = Modifier.weight(1f),
-                        onClick = onOpenCollections,
+                        onClick = { onOpenCollections(1) },
                     )
                     ProfileStat(
                         emoji = "💖",
                         value = state.counts["favorites"] ?: 0,
                         label = "Favourites",
                         modifier = Modifier.weight(1f),
-                        onClick = onOpenCollections,
+                        onClick = { onOpenCollections(0) },
                     )
                 }
             }
@@ -220,7 +220,7 @@ fun ProfileScreen(
 
             item { SectionTitle(title = "Collections") }
             item {
-                PastelCard(onClick = onOpenCollections, contentPadding = 16.dp) {
+                PastelCard(onClick = { onOpenCollections(0) }, contentPadding = 16.dp) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Surface(shape = CircleShape, color = LavenderSoft) {
                             Box(Modifier.size(46.dp), contentAlignment = Alignment.Center) {

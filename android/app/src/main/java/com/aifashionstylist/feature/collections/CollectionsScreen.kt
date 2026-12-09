@@ -65,13 +65,14 @@ import kotlin.math.roundToInt
 fun CollectionsScreen(
     onBack: () -> Unit,
     onOpenOutfit: (String) -> Unit,
+    initialTab: Int = 0,
 ) {
     val container = LocalAppContainer.current
     val viewModel: CollectionsViewModel = viewModel(
         factory = viewModelFactory { initializer { CollectionsViewModel(container) } }
     )
     val state by viewModel.state.collectAsState()
-    var tab by remember { mutableStateOf(0) }
+    var tab by remember { mutableStateOf(initialTab) }
     var selectedTryOn by remember { mutableStateOf<SavedTryOn?>(null) }
 
     LaunchedEffect(Unit) { viewModel.load() }

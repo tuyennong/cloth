@@ -43,6 +43,14 @@ class CatalogViewModel(private val container: AppContainer) : ViewModel() {
                 }
             }
         }
+        viewModelScope.launch {
+            container.wardrobe.wardrobe().onSuccess { wardrobe ->
+                val saved = wardrobe.items.mapNotNull { it.catalogItemId }.toSet()
+                if (saved.isNotEmpty()) {
+                    _state.update { it.copy(savedIds = it.savedIds + saved) }
+                }
+            }
+        }
         load()
     }
 

@@ -33,14 +33,6 @@ class ProfileViewModel(private val container: AppContainer) : ViewModel() {
     private val _state = MutableStateFlow(ProfileState())
     val state: StateFlow<ProfileState> = _state.asStateFlow()
 
-    private var loaded = false
-
-    fun load() {
-        if (loaded) return
-        loaded = true
-        refresh()
-    }
-
     fun refresh() {
         viewModelScope.launch {
             _state.update { it.copy(loading = true, error = null) }

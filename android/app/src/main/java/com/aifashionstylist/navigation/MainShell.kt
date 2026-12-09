@@ -40,17 +40,18 @@ import com.aifashionstylist.feature.wardrobe.WardrobeScreen
 
 private data class Tab(
     val route: String,
+    val navRoute: String,
     val label: String,
     val icon: ImageVector,
     val selectedIcon: ImageVector,
 )
 
 private val tabs = listOf(
-    Tab(Routes.Home, "Home", Icons.Rounded.Home, Icons.Rounded.Home),
-    Tab(Routes.Wardrobe, "Wardrobe", Icons.Rounded.Checkroom, Icons.Rounded.Checkroom),
-    Tab(Routes.Stylist, "Stylist", Icons.Rounded.AutoAwesome, Icons.Rounded.AutoAwesome),
-    Tab(Routes.TryOn, "Try on", Icons.Rounded.PhotoCamera, Icons.Rounded.PhotoCamera),
-    Tab(Routes.Profile, "Profile", Icons.Rounded.Person, Icons.Rounded.Person),
+    Tab(Routes.Home, Routes.Home, "Home", Icons.Rounded.Home, Icons.Rounded.Home),
+    Tab(Routes.Wardrobe, Routes.Wardrobe, "Wardrobe", Icons.Rounded.Checkroom, Icons.Rounded.Checkroom),
+    Tab(Routes.Stylist, Routes.stylist(), "Stylist", Icons.Rounded.AutoAwesome, Icons.Rounded.AutoAwesome),
+    Tab(Routes.TryOn, Routes.tryOn(), "Try on", Icons.Rounded.PhotoCamera, Icons.Rounded.PhotoCamera),
+    Tab(Routes.Profile, Routes.Profile, "Profile", Icons.Rounded.Person, Icons.Rounded.Person),
 )
 
 @Composable
@@ -69,7 +70,7 @@ fun MainShell(onSignOut: () -> Unit) {
                         val selected = currentRoute == tab.route
                         NavigationBarItem(
                             selected = selected,
-                            onClick = { navController.switchTab(tab.route) },
+                            onClick = { navController.switchTab(tab.navRoute) },
                             icon = {
                                 Icon(
                                     if (selected) tab.selectedIcon else tab.icon,
@@ -101,7 +102,7 @@ fun MainShell(onSignOut: () -> Unit) {
                     onOpenWardrobe = { navController.switchTab(Routes.Wardrobe) },
                     onOpenStylist = { occasion ->
                         if (occasion == null) {
-                            navController.switchTab(Routes.Stylist)
+                            navController.switchTab(Routes.stylist())
                         } else {
                             navController.navigate(Routes.stylist(occasion)) { launchSingleTop = true }
                         }
@@ -161,14 +162,14 @@ fun MainShell(onSignOut: () -> Unit) {
                 TryOnScreen(
                     initialOutfitId = entry.arguments?.getString("outfitId"),
                     initialOutfitName = entry.arguments?.getString("outfitName"),
-                    onOpenStylist = { navController.switchTab(Routes.Stylist) },
+                    onOpenStylist = { navController.switchTab(Routes.stylist()) },
                 )
             }
 
             composable(Routes.Profile) {
                 ProfileScreen(
                     onSignOut = onSignOut,
-                    onOpenCollections = { navController.navigate(Routes.Collections) },
+                    onOpenCollections = { tab -> navController.navigate(Routes.collections(tab)) },
                 )
             }
 
@@ -176,12 +177,21 @@ fun MainShell(onSignOut: () -> Unit) {
                 CatalogScreen(onBack = { navController.popBackStack() })
             }
 
-            composable(Routes.Collections) {
+            composable(
+                route = Routes.Collections,
+                arguments = listOf(
+                    navArgument("tab") {
+                        type = NavType.IntType
+                        defaultValue = 0
+                    },
+                ),
+            ) { entry ->
                 CollectionsScreen(
                     onBack = { navController.popBackStack() },
                     onOpenOutfit = { outfitId ->
                         navController.navigate(Routes.outfit(outfitId))
                     },
+                    initialTab = entry.arguments?.getInt("tab") ?: 0,
                 )
             }
 
